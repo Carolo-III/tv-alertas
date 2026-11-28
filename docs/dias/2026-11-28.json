@@ -1,0 +1,57 @@
+{
+  "fecha": "2026-11-28",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "El debate electoral a cuatro arrasa con 10,2 millones de espectadores (70,5% de cuota), La 1 lidera con el debate y programas especiales, mientras continúa GH VIP en Telecinco",
+  "alertas": {
+    "estrenos": [],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "El debate a cuatro congregó a una media de 10,2 millones de espectadores y logró una cuota del 70,5%",
+        "cadena": "Varias",
+        "detalle": "Debate electoral a cuatro emitido por 22 cadenas organizado por la Academia de Televisión antes de las elecciones del 29N",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/debate-cuatro-congrego-una-media-10-2-millones-espectadores-una-cuota-70-5-otorgo-victoria-1_7066510_0.html"
+      },
+      {
+        "titular": "EL DEBATE.26 (La1) es lo más visto de ayer gracias a 3.345.000 espectadores como promedio y el 23,1% de cuota de pantalla",
+        "cadena": "La 1",
+        "detalle": "Debate electoral del 26 de noviembre en La 1, día de reflexión antes de las elecciones",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-26-de-noviembre-2026/"
+      },
+      {
+        "titular": "El especial de La 1 con Pepa Bueno lidera el post debate superando el millón con un 18%",
+        "cadena": "La 1",
+        "detalle": "Programa especial de análisis post-debate electoral con Pepa Bueno",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-jueves-26-noviembre-debate-pepa-bueno-138859/"
+      },
+      {
+        "titular": "'La hora de La 1' de Silvia Intxaurrondo se dispara a un 28,7% en el último día de campaña",
+        "cadena": "La 1",
+        "detalle": "Programa especial del último día de campaña electoral con datos de audiencia excepcionales",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-viernes-27-noviembre-la-hora-de-la-1-138862/"
+      }
+    ],
+    "entrevistas": [],
+    "parrilla": [],
+    "records": [
+      {
+        "titular": "El debate a cuatro congregó a una media de 10,2 millones de espectadores y logró una cuota del 70,5%",
+        "cadena": "Varias",
+        "detalle": "Dato histórico de audiencia para el debate electoral emitido por 22 cadenas simultáneamente",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/debate-cuatro-congrego-una-media-10-2-millones-espectadores-una-cuota-70-5-otorgo-victoria-1_7066510_0.html"
+      },
+      {
+        "titular": "'La hora de La 1' de Silvia Intxaurrondo se dispara a un 28,7% en el último día de campaña",
+        "cadena": "La 1",
+        "detalle": "Récord excepcional para el programa en el contexto del último día de campaña electoral",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-viernes-27-noviembre-la-hora-de-la-1-138862/"
+      }
+    ]
+  }
+}
