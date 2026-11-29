@@ -1,0 +1,58 @@
+{
+  "fecha": "2026-11-29",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "Jornada electoral 29N con especiales informativos liderando: 'La hora de La 1' alcanza récord del 28,7% en último día de campaña y se emitió el 'Debate a Cuatro'.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'La ruleta de la suerte noche' despide temporada líder con un 10,9% y más de un millón",
+        "cadena": "Antena 3",
+        "detalle": "Final de temporada del programa nocturno con más de 1 millón de espectadores",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-sabado-28-noviembre-ruleta-suerte-noche-138869/"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "DEBATE A CUATRO – Elecciones 29N",
+        "cadena": "Varias",
+        "detalle": "Debate electoral especial con motivo de las elecciones del 29 de noviembre",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/27/debate-a-cuatro-elecciones-29n/"
+      },
+      {
+        "titular": "Cara a Cara – Debate electoral",
+        "cadena": "Varias",
+        "detalle": "Debate electoral especial en formato cara a cara previo a las elecciones",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/20/cara-a-cara-debate-electoral/"
+      }
+    ],
+    "entrevistas": [],
+    "parrilla": [],
+    "records": [
+      {
+        "titular": "'La hora de La 1' de Silvia Intxaurrondo se dispara a un 28,7% en el último día de campaña",
+        "cadena": "La 1",
+        "detalle": "Récord histórico del programa informativo con 28,7% de share en contexto electoral",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-viernes-27-noviembre-la-hora-de-la-1-138862/"
+      },
+      {
+        "titular": "ANTENA 3 NOTICIAS 1 FIN DE SEMANA es lo más visto con 1.808.000 espectadores y 20,9%",
+        "cadena": "Antena 3",
+        "detalle": "Liderazgo del informativo de fin de semana del 28 de noviembre",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-28-de-noviembre-2026/"
+      },
+      {
+        "titular": "ANTENA 3 NOTICIAS 1 es lo más visto con 1.996.000 espectadores y 23,2%",
+        "cadena": "Antena 3",
+        "detalle": "Liderazgo del informativo del viernes 27 de noviembre, Antena 3 cadena más vista del día con 13%",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-27-de-noviembre-2026/"
+      }
+    ]
+  }
+}
