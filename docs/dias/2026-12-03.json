@@ -1,0 +1,13 @@
+{
+  "fecha": "2026-12-03",
+  "hay_alertas": false,
+  "resumen_ejecutivo": "Error en análisis — revisar log",
+  "alertas": {
+    "estrenos": [],
+    "deportes": [],
+    "especiales": [],
+    "entrevistas": [],
+    "parrilla": [],
+    "records": []
+  }
+}
