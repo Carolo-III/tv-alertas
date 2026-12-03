@@ -1,13 +1,137 @@
 {
   "fecha": "2026-12-03",
-  "hay_alertas": false,
-  "resumen_ejecutivo": "Error en análisis — revisar log",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "'El Hormiguero' supera los 2 millones con la visita de Ayuso, 'Marusia' se estrena con un 10,3% y Telecinco prepara 'Forum' con Ana Terradillos, mientras 'Gran Hermano VIP' rectifica su horario.",
   "alertas": {
-    "estrenos": [],
+    "estrenos": [
+      {
+        "titular": "'Marusia' se estrena con un 10,3%",
+        "cadena": "",
+        "detalle": "Debut del programa el miércoles 2 de diciembre, con un 10,3% de cuota según el resumen de audiencias de Fórmula TV.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-2-diciembre-ayuso-hormiguero-138901/"
+      },
+      {
+        "titular": "Telecinco recupera los programas de juicios con 'Forum', que presentará Ana Terradillos",
+        "cadena": "Telecinco",
+        "detalle": "Nuevo formato de juicios que recupera la fórmula de 'Veredicto' o 'De buena Ley', con Ana Terradillos al frente.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/telecinco-recupera-los-programas-juicios-con-forum-que-presentara-ana-terradillos_7068803_0.html"
+      },
+      {
+        "titular": "Arturo Valls y la tercera temporada de 'Lol: si te ríes pierdes'",
+        "cadena": "Amazon Prime Video",
+        "detalle": "Amazon estrena la tercera temporada el 8 de diciembre. Es plataforma, no cadena de interés principal, pero compite por la audiencia de entretenimiento.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/arturo-valls-anillo-georgina-rodriguez-foco-que-se-llevo-por-delante-resines-eso-eclipsaba-todo_7069002_0.html"
+      },
+      {
+        "titular": "Carmen Machi presenta la segunda temporada de 'Celeste' en 'La Revuelta'",
+        "cadena": "Movistar Plus+",
+        "detalle": "Segunda temporada de la serie de Movistar+, promocionada en el programa de David Broncano.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/carmen-machi-opina-revuelta-sobre-una-alianza-pp-vox-se-van-ir-juntos-cama-pero-no-se-van-entender_7069531_0.html"
+      }
+    ],
     "deportes": [],
-    "especiales": [],
-    "entrevistas": [],
-    "parrilla": [],
-    "records": []
+    "especiales": [
+      {
+        "titular": "Cobertura televisiva de las elecciones del 29N y cambio de Gobierno",
+        "cadena": "Varias",
+        "detalle": "Tras las elecciones del 29N, los programas de actualidad y entretenimiento siguen girando en torno al cambio de Gobierno. Antes hubo debates como 'Cara a cara' y el 'Debate a Cuatro'.",
+        "fuente": "DOS30 / 20minutos TV",
+        "url": "https://www.dos30.com/actualidad/2026/11/27/debate-a-cuatro-elecciones-29n/"
+      },
+      {
+        "titular": "La campaña electoral en redes sociales",
+        "cadena": "Varias",
+        "detalle": "Análisis del impacto de la campaña electoral en redes sociales, contexto de la cobertura televisiva.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/30/la-campana-electoral-en-redes-sociales/"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Isabel Díaz Ayuso en 'El Hormiguero': primera entrevista tras publicar su libro 'Íntimo'",
+        "cadena": "Antena 3",
+        "detalle": "Segunda visita de la presidenta madrileña al programa de Pablo Motos, con el juego musical y la presentación de su libro.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/isabel-diaz-ayuso-revela-hormiguero-como-eligio-portada-su-libro-soy-yo-un-momento-cualquiera-con-mis-dificultades_7068967_0.html"
+      },
+      {
+        "titular": "Ayuso vuelve a adivinar las canciones de 'El Hormiguero'",
+        "cadena": "Antena 3",
+        "detalle": "Reconoce a Alaska, Mecano y Ska-P, pero falla con 'Pedro' de Raffaella Carrà.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/ayuso-vuelve-adivinar-las-canciones-hormiguero-reconoce-alaska-mecano-ska-p-pero-falla-pedro-raffaella-carra_7068994_0.html"
+      },
+      {
+        "titular": "Karla Sofía Gascón en 'La Revuelta': la entrevista más incómoda",
+        "cadena": "La 1",
+        "detalle": "La actriz pide perdón a Pablo Motos por acudir y critica todo en la entrevista, que se ha recordado como una de las más incómodas del programa.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/entrevista-mas-incomoda-revuelta-con-karla-sofia-gascon-pidiendo-perdon-pablo-motos-por-ir-criticandolo-todo_7069129_0.html"
+      },
+      {
+        "titular": "Carmen Machi opina en 'La Revuelta' sobre una alianza de PP y Vox",
+        "cadena": "La 1",
+        "detalle": "La actriz visitó el programa de David Broncano para presentar la segunda temporada de 'Celeste'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/carmen-machi-opina-revuelta-sobre-una-alianza-pp-vox-se-van-ir-juntos-cama-pero-no-se-van-entender_7069531_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "'Gran Hermano VIP' da marcha atrás al retraso de su horario",
+        "cadena": "Telecinco",
+        "detalle": "Tras la petición de los fans, el programa mantiene su horario anterior y renuncia al retraso previsto.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gran-hermano-vip-escucha-los-fans-da-marcha-atras-retraso-su-horario-habeis-pedido-aqui-teneis_7068847_0.html"
+      },
+      {
+        "titular": "Sandra Sabatés presentará 'Equipo de Investigación' durante la baja de Glòria Serra",
+        "cadena": "laSexta",
+        "detalle": "Sabatés presenta la emisión del viernes, con un reportaje sobre la fabricación barata en China.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/sandra-sabates-presentara-equipo-investigacion-durante-baja-medica-gloria-serra_7069399_0.html"
+      },
+      {
+        "titular": "Telecinco prepara 'Forum', un formato de juicios",
+        "cadena": "Telecinco",
+        "detalle": "Movimiento estratégico de Telecinco al recuperar un género de programas de juicios.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/telecinco-recupera-los-programas-juicios-con-forum-que-presentara-ana-terradillos_7068803_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'El Hormiguero' supera los 2 millones con Ayuso",
+        "cadena": "Antena 3",
+        "detalle": "La visita de Ayuso lleva al programa por encima de los 2 millones de espectadores el miércoles 2 de diciembre.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-2-diciembre-ayuso-hormiguero-138901/"
+      },
+      {
+        "titular": "'Antena 3 Noticias 2' lo más visto del día con 2.356.000 espectadores",
+        "cadena": "Antena 3",
+        "detalle": "18,7% de cuota. Antena 3 fue la cadena más vista del día con un 14,4%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-02-de-diciembre-2026/"
+      },
+      {
+        "titular": "'La que se avecina' cae a un 7,7% y Cuatro vuelve a superar a Telecinco en el día",
+        "cadena": "Telecinco / Cuatro",
+        "detalle": "La serie de Telecinco baja a un 7,7% de cuota el martes 1 de diciembre, y Cuatro supera a Telecinco en el total del día.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-martes-1-diciembre-la-que-se-avecina-138893/"
+      },
+      {
+        "titular": "Lo + visto de noviembre 2026 y líderes de la TV en redes",
+        "cadena": "Varias",
+        "detalle": "Se publican los balances mensuales de audiencia y redes sociales de noviembre.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/12/01/lo-visto-noviembre-2026/"
+      }
+    ]
   }
 }
