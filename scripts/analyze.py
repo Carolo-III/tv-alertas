@@ -72,39 +72,29 @@ def analizar(datos_raw):
     print("  Llamando a Claude API...")
     respuesta = cliente.messages.create(
         model="claude-sonnet-5-5",
-        max_tokens=3000,
+        max_tokens=8000,
         system=PROMPT_SISTEMA,
         messages=[{"role": "user", "content": prompt_usuario}]
     )
 
-    texto = respuesta.content[0].text.strip()
-    if texto.startswith("```"):
-        texto = texto.split("```")[1]
-        if texto.startswith("json"):
-            texto = texto[4:]
-    texto = texto.strip()
+    # Unir todos los bloques de texto (ignora bloques que no sean texto)
+    texto = "".join(b.text for b in respuesta.content if getattr(b, "type", "") == "text").strip()
+    print(f"  Respuesta: {len(texto)} caracteres, stop_reason={respuesta.stop_reason}")
 
-    # Si el JSON está truncado, intentar repararlo cerrando estructura
+    # Extraer el objeto JSON: desde la primera { hasta la última }
+    i, j = texto.find("{"), texto.rfind("}")
     try:
-        resultado = json.loads(texto)
-    except json.JSONDecodeError:
-        # Intentar cerrar JSON truncado añadiendo cierres
-        for sufijo in [']}}}', ']}', '}}', '}']:
-            try:
-                resultado = json.loads(texto + sufijo)
-                print("  Aviso: JSON reparado con sufijo de cierre")
-                break
-            except json.JSONDecodeError:
-                continue
-        else:
-            # Si no se puede reparar, devolver estructura vacía
-            print("  Aviso: JSON no parseable, devolviendo estructura vacía")
-            resultado = {
-                "fecha": fecha,
-                "hay_alertas": False,
-                "resumen_ejecutivo": "Error en análisis — revisar log",
-                "alertas": {k: [] for k in ["estrenos","deportes","especiales","entrevistas","parrilla","records"]}
-            }
+        if i == -1 or j <= i:
+            raise ValueError("No hay objeto JSON en la respuesta")
+        resultado = json.loads(texto[i:j + 1])
+    except (ValueError, json.JSONDecodeError) as e:
+        # Fallar de forma visible: mostrar la respuesta cruda y abortar
+        # (así el workflow sale en rojo y no se publica un informe vacío)
+        print(f"  ERROR parseando JSON: {e}")
+        print("  --- RESPUESTA CRUDA (primeros 2000 caracteres) ---")
+        print(texto[:2000])
+        print("  --- FIN ---")
+        raise
 
     resultado["fecha"] = fecha
     return resultado
