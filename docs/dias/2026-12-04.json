@@ -1,0 +1,123 @@
+{
+  "fecha": "2026-12-04",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "Atresmedia anuncia a Pedroche y Chicote para sus Campanadas, 'El hormiguero' supera los 2 millones con Ayuso, 'Marusia' se estrena con un 10,3% y 'GH VIP 9' sigue cayendo en una noche repartida entre 'Horizonte' y 'El perro andaluz'.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'El hormiguero' supera los 2 millones con Ayuso y 'Marusia' se estrena con un 10,3%",
+        "cadena": "Varias",
+        "detalle": "Debut de 'Marusia' con un 10,3% de share el miércoles 2 de diciembre.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-2-diciembre-ayuso-hormiguero-138901/"
+      },
+      {
+        "titular": "Cristina Porta, primera expulsada de 'GH VIP 9'",
+        "cadena": "Telecinco",
+        "detalle": "Primera expulsión del reality tras un cara a cara con Gianmarco Onestini presentado por Jorge Javier Vázquez. Porta critica a la cadena.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/primera-expulsion-gh-vip-9-ya-tiene-veredicto-cristina-porta-gianmarco-onestini-cara-cara-antes-resolucion_7069547_0.html"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Cristina Pedroche y Alberto Chicote repiten como presentadores de las Campanadas de Atresmedia",
+        "cadena": "Antena 3",
+        "detalle": "Pedroche despedirá el año en Atresmedia por 13ª vez consecutiva junto a Chicote.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/cristina-pedroche-alberto-chicote-repiten-como-presentadores-las-campanadas-atresmedia-este-ano-seran-historicas_7069799_0.html"
+      },
+      {
+        "titular": "De la Puerta del Sol a Elche, pasando por Santiago: las Campanadas ya tienen famosos y sedes",
+        "cadena": "Varias",
+        "detalle": "Se conocen los famosos y las localizaciones de las Campanadas de Nochevieja de las distintas cadenas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/puerta-sol-elche-pasando-por-santiago-las-campanadas-ya-tienen-famosos-para-darlas-desde-donde-hacerlo_7069915_0.html"
+      },
+      {
+        "titular": "Debate a Cuatro – Elecciones 29N / Cara a Cara – Debate electoral",
+        "cadena": "Cuatro",
+        "detalle": "Contexto electoral reciente (elecciones 29N) con debates televisivos analizados por DOS30; el cambio de Gobierno marca la actualidad televisiva.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/27/debate-a-cuatro-elecciones-29n/"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "El hormiguero supera los 2 millones con Ayuso",
+        "cadena": "Antena 3",
+        "detalle": "Entrevista a Isabel Díaz Ayuso en 'El hormiguero', con más de 2 millones de espectadores el miércoles.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-2-diciembre-ayuso-hormiguero-138901/"
+      },
+      {
+        "titular": "La entrevista más incómoda de 'La Revuelta', con Karla Sofía Gascón",
+        "cadena": "La 1",
+        "detalle": "Gascón pide perdón a Pablo Motos por acudir y lo critica todo; Carmen Machi también pasó por el programa de Broncano.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/entrevista-mas-incomoda-revuelta-con-karla-sofia-gascon-pidiendo-perdon-pablo-motos-por-ir-criticandolo-todo_7069129_0.html"
+      },
+      {
+        "titular": "Víctor de Aldama opina en 'Horizonte' sobre el informe de la UCO",
+        "cadena": "Cuatro",
+        "detalle": "Aldama asegura que 'habrá otro muchísimo más contundente'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/victor-aldama-opina-horizonte-sobre-informe-uco-habra-otro-muchisimo-mas-contundente_7069548_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "Sandra Sabatés presentará 'Equipo de Investigación' durante la baja médica de Glòria Serra",
+        "cadena": "laSexta",
+        "detalle": "Sabatés presenta la emisión del viernes con un reportaje sobre fabricación barata en China.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/sandra-sabates-presentara-equipo-investigacion-durante-baja-medica-gloria-serra_7069399_0.html"
+      },
+      {
+        "titular": "Salvador Illa aparece por sorpresa en 'Polònia' para despedir a Queco Novell",
+        "cadena": "TV3",
+        "detalle": "El actor que imita a Illa deja el programa tras 20 años.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/salvador-illa-aparece-por-sorpresa-polonia-para-despedirse-actor-que-le-imita-que-deja-programa-tras-20-anos_7069862_0.html"
+      },
+      {
+        "titular": "Ana de Roque se jubila del 'Telediario' tras 37 años en TVE",
+        "cadena": "La 1",
+        "detalle": "Despedida emotiva de la presentadora en el Telediario.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/los-besos-sonoros-que-nunca-antes-sonaron-telediario-emocion-jubilacion-ana-roque_7069543_3.html"
+      },
+      {
+        "titular": "Carmen Machi revela en 'La Revuelta' que grabó un programa hace dos meses y no se emitió",
+        "cadena": "La 1",
+        "detalle": "Programa grabado y no emitido: \"Pasaron muchas cosas\".",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/carmen-machi-revela-revuelta-que-grabo-un-programa-hace-dos-meses-no-se-emitio-pasaron-muchas-cosas_7069661_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'Horizonte' y 'El perro andaluz' se reparten la noche, mientras 'GH VIP' sigue cayendo",
+        "cadena": "Varias",
+        "detalle": "Jueves 3 de diciembre: 'GH VIP 9' continúa en descenso de audiencia frente a 'Horizonte' y 'El perro andaluz'.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-jueves-3-diciembre-horizonte-andaluz-138912/"
+      },
+      {
+        "titular": "Audiencias 03 de diciembre 2026: Antena 3 Noticias 1 lo más visto",
+        "cadena": "Antena 3",
+        "detalle": "2.190.000 espectadores y 24,2% de cuota; Antena 3 cadena más vista del día con 14,1%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-03-de-diciembre-2026/"
+      },
+      {
+        "titular": "Audiencias 02 de diciembre 2026: Antena 3 Noticias 2 lo más visto",
+        "cadena": "Antena 3",
+        "detalle": "2.356.000 espectadores y 18,7%; Antena 3 cadena más vista con 14,4%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-02-de-diciembre-2026/"
+      }
+    ]
+  }
+}
