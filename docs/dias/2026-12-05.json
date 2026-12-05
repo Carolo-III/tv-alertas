@@ -1,0 +1,130 @@
+{
+  "fecha": "2026-12-05",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "Atresmedia confirma a Pedroche y Chicote para unas Campanadas 'históricas' y Canal Sur las emitirá desde Ceuta. Mientras, '¡De viernes!' lidera frente al estreno de 'El año que naciste' y 'GH VIP 9' sigue cayendo.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'¡De viernes!' sube y lidera con Blanca Romero frente al estreno de 'El año que naciste'",
+        "cadena": "Varias",
+        "detalle": "Estreno de 'El año que naciste' el viernes 4 de diciembre, con datos de audiencia por debajo del líder de la noche, '¡De viernes!' de Telecinco.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-viernes-4-diciembre-de-viernes-lidera-138919/"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Cristina Pedroche y Alberto Chicote repiten como presentadores de las Campanadas de Atresmedia: 'Este año serán históricas'",
+        "cadena": "Antena 3",
+        "detalle": "Atresmedia confirma a la pareja en la Puerta del Sol para despedir 2026. Pedroche acumula 13 años como presentadora de las Campanadas y Chicote repite por undécimo año consecutivo.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/cristina-pedroche-alberto-chicote-repiten-como-presentadores-las-campanadas-atresmedia-este-ano-seran-historicas_7069799_0.html"
+      },
+      {
+        "titular": "Alberto Chicote y Cristina Pedroche desvelan cómo afrontan su regreso a las Campanadas de Atresmedia",
+        "cadena": "Antena 3",
+        "detalle": "La pareja vuelve a la Puerta del Sol el 31 de diciembre y define el regreso como 'un privilegio, un regalo'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/alberto-chicote-cristina-pedroche-desvelan-como-afrontan-su-regreso-las-campanadas-atresmedia-es-un-privilegio-un-regalo_7069987_0.html"
+      },
+      {
+        "titular": "Canal Sur retransmitirá sus campanadas de Nochevieja desde Ceuta",
+        "cadena": "Canal Sur",
+        "detalle": "La bienvenida a 2027 de la autonómica andaluza se emitirá desde Ceuta por televisión y radio, según se anunció en 'Andalucía Directo'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/canal-sur-retransmitira-sus-campanadas-nochevieja-desde-ceuta_7070045_0.html"
+      },
+      {
+        "titular": "De la Puerta del Sol a Elche, pasando por Santiago: las Campanadas ya tienen famosos para darlas y desde dónde hacerlo",
+        "cadena": "Varias",
+        "detalle": "Resumen de las cadenas, presentadores y localizaciones de las Campanadas de Nochevieja 2026.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/puerta-sol-elche-pasando-por-santiago-las-campanadas-ya-tienen-famosos-para-darlas-desde-donde-hacerlo_7069915_0.html"
+      },
+      {
+        "titular": "Debate a Cuatro – Elecciones 29N",
+        "cadena": "Cuatro",
+        "detalle": "Dos30 recoge el debate electoral emitido por Cuatro antes de las elecciones del 29N, con la campaña como contexto televisivo reciente.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/27/debate-a-cuatro-elecciones-29n/"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "La reacción de Carmen Borrego a la entrevista de Carlo Costanzia en '¡De viernes!'",
+        "cadena": "Telecinco",
+        "detalle": "Carlo Costanzia, pareja de Alejandra Rubio, se sentó en '¡De viernes!' para hablar de las polémicas de su entorno familiar. El programa lideró la noche.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/reaccion-carmen-borrego-entrevista-carlo-costanzia-viernes-le-ve-falto-coherencia_7070021_0.html"
+      },
+      {
+        "titular": "La familia Flores se mantiene al margen de las declaraciones de Blanca Romero en '¡De viernes!'",
+        "cadena": "Telecinco",
+        "detalle": "La entrevista a Blanca Romero, en la que cargó contra Quique Sánchez Flores, impulsó el liderazgo del programa el viernes.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/familia-flores-se-mantiene-margen-las-declaraciones-blanca-romero-viernes-que-hablen-ellos_7070043_0.html"
+      },
+      {
+        "titular": "Víctor de Aldama opina en 'Horizonte' sobre el informe de la UCO",
+        "cadena": "Cuatro",
+        "detalle": "Entrevista al empresario en 'Horizonte' sobre el informe de la UCO. El programa fue uno de los más competidos del jueves 3.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/victor-aldama-opina-horizonte-sobre-informe-uco-habra-otro-muchisimo-mas-contundente_7069548_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "Queco Novell anuncia su marcha de 'Polònia' tras 20 años en el programa",
+        "cadena": "3Cat",
+        "detalle": "Salida de un rostro histórico del programa satírico de 3Cat, con aparición sorpresa de Salvador Illa en un sketch de despedida.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/queco-novell-anuncia-su-marcha-polonia-tras-20-anos-programa-he-acabado-una-etapa_7069949_0.html"
+      },
+      {
+        "titular": "Carmen Machi revela en 'La Revuelta' que grabó un programa hace dos meses y no se emitió",
+        "cadena": "La 1",
+        "detalle": "Machi cuenta que un programa grabado hace dos meses no llegó a emitirse, un posible movimiento de programación.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/carmen-machi-revela-revuelta-que-grabo-un-programa-hace-dos-meses-no-se-emitio-pasaron-muchas-cosas_7069661_0.html"
+      },
+      {
+        "titular": "Cristina Porta carga contra Telecinco tras ser la primera expulsada de 'GH VIP 9'",
+        "cadena": "Telecinco",
+        "detalle": "Primera expulsión de 'GH VIP 9', reality que según Fórmula TV sigue cayendo en audiencia.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/cristina-porta-carga-contra-telecinco-tras-ser-primera-expulsada-gh-vip-9-nunca-me-senti-muy-valorada_7069791_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'¡De viernes!' sube y lidera con Blanca Romero frente al estreno de 'El año que naciste'",
+        "cadena": "Telecinco",
+        "detalle": "El programa mejora su dato y gana la noche del viernes 4 de diciembre.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-viernes-4-diciembre-de-viernes-lidera-138919/"
+      },
+      {
+        "titular": "'Horizonte' y 'El perro andaluz' se reparten la noche, mientras 'GH VIP' sigue cayendo",
+        "cadena": "Cuatro / Canal Sur",
+        "detalle": "Noche del jueves 3 muy repartida. 'GH VIP 9' encadena caídas de audiencia.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-jueves-3-diciembre-horizonte-andaluz-138912/"
+      },
+      {
+        "titular": "Audiencias 03 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "Antena 3 Noticias 1 lo más visto con 2.190.000 espectadores y un 24,2 %. Antena 3 fue la cadena líder con un 14,1 % de cuota.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-03-de-diciembre-2026/"
+      },
+      {
+        "titular": "Audiencias 04 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "Antena 3 Noticias 1 lo más visto con 1.948.000 espectadores y un 23,1 %. Antena 3 fue la cadena líder del día con un 12,5 %.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-04-de-diciembre-2026/"
+      }
+    ]
+  }
+}
