@@ -1,0 +1,95 @@
+{
+  "fecha": "2026-12-06",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "'¡De viernes!' (Telecinco) lidera el viernes frente al estreno de 'El año que naciste', mientras 'GH VIP 9' sigue cayendo en audiencia y Antena 3 es la cadena más vista del día con un 12,5 %.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'¡De viernes!' sube y lidera con Blanca Romero frente al estreno de 'El año que naciste'",
+        "cadena": "Varias",
+        "detalle": "Debut de 'El año que naciste' en la noche del viernes 4 de diciembre, en competencia directa con '¡De viernes!' de Telecinco, que lidera la franja.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-viernes-4-diciembre-de-viernes-lidera-138919/"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "DEBATE A CUATRO – Elecciones 29N",
+        "cadena": "Cuatro",
+        "detalle": "Debate electoral emitido en Cuatro con motivo de las elecciones del 29N, recogido por DOS30 junto al análisis de la campaña en redes.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/27/debate-a-cuatro-elecciones-29n/"
+      },
+      {
+        "titular": "Cara a Cara – Debate electoral",
+        "cadena": "Varias",
+        "detalle": "Cara a cara electoral previo a los comicios del 29N, con seguimiento de DOS30.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/20/cara-a-cara-debate-electoral/"
+      },
+      {
+        "titular": "LA CAMPAÑA ELECTORAL EN REDES SOCIALES",
+        "cadena": "Varias",
+        "detalle": "Análisis del impacto en redes de la campaña electoral y de la cobertura televisiva.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/30/la-campana-electoral-en-redes-sociales/"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Juan del Val, en 'El Hormiguero' sobre quién será el nuevo líder del PSOE: \"Estoy seguro de que no lo conocemos\"",
+        "cadena": "Antena 3",
+        "detalle": "El escritor opina en 'El Hormiguero' sobre la sucesión en el PSOE.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/juan-val-hormiguero-sobre-quien-sera-nuevo-lider-psoe-estoy-seguro-no-conocemos_7070328_0.html"
+      },
+      {
+        "titular": "Carlo Costanzia se sincera sobre su relación con sus padres en '¡De viernes!'",
+        "cadena": "Telecinco",
+        "detalle": "Entrevista en '¡De viernes!' al novio de Alejandra Rubio; Mar Flores reaccionó después. Contribuye al liderazgo del programa.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/carlo-costanzia-se-sincera-sobre-su-relacion-con-sus-padres-han-pasado-35-anos-creo-que-ya-es-hora-pasar-pagina_7070220_0.html"
+      },
+      {
+        "titular": "Terelu Campos se derrumba al hablar de la situación que atraviesa su familia en '¡De viernes!'",
+        "cadena": "Telecinco",
+        "detalle": "Momento emotivo en '¡De viernes!' por la polémica familiar entre Alejandra Rubio y José María Almoguera.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/terelu-campos-se-derrumba-hablar-situacion-que-atraviesa-su-familia-hablo-poco-con-mi-hermana_7070214_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "'Horizonte' y 'El perro andaluz' se reparten la noche, mientras 'GH VIP' sigue cayendo",
+        "cadena": "Telecinco",
+        "detalle": "'GH VIP 9' continúa en descenso de audiencia el jueves 3 de diciembre. Cristina Porta ha sido expulsada del reality.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-jueves-3-diciembre-horizonte-andaluz-138912/"
+      }
+    ],
+    "records": [
+      {
+        "titular": "Audiencias 04 de diciembre 2026: Antena 3 Noticias 1 lo más visto y Antena 3 cadena líder",
+        "cadena": "Antena 3",
+        "detalle": "'Antena 3 Noticias 1' lidera con 1.948.000 espectadores y un 23,1 % de cuota. Antena 3 es la cadena más vista del día con un 12,5 %.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-04-de-diciembre-2026/"
+      },
+      {
+        "titular": "'¡De viernes!' sube y lidera con Blanca Romero",
+        "cadena": "Telecinco",
+        "detalle": "El programa sube en audiencia y lidera su franja del viernes frente al estreno de 'El año que naciste'.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-viernes-4-diciembre-de-viernes-lidera-138919/"
+      },
+      {
+        "titular": "LO + VISTO NOVIEMBRE 2026",
+        "cadena": "Varias",
+        "detalle": "Balance mensual de los programas más vistos de noviembre, mes con los debates electorales del 29N.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/12/01/lo-visto-noviembre-2026/"
+      }
+    ]
+  }
+}

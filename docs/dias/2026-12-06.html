@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>TV Alertas — Domingo 6 de diciembre de 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0a0a0b;
+  --bg2: #111113;
+  --bg3: #1a1a1d;
+  --border: #2a2a2e;
+  --text: #e8e8ec;
+  --text-muted: #6b6b78;
+  --accent: #e8c547;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+  padding: 20px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  background: rgba(10,10,11,0.95);
+  backdrop-filter: blur(8px);
+  z-index: 100;
+}
+
+.site-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 24px;
+  letter-spacing: 2px;
+  color: var(--accent);
+}
+
+.site-subtitle {
+  font-size: 12px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+}
+.nav-link:hover { color: var(--accent); }
+
+main { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+
+.fecha-display {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px;
+  letter-spacing: 3px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.resumen-ejecutivo {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+  padding-left: 16px;
+  border-left: 3px solid var(--accent);
+}
+
+.sin-alertas {
+  text-align: center;
+  padding: 80px 24px;
+  color: var(--text-muted);
+}
+
+.sin-alertas .icon { font-size: 48px; margin-bottom: 16px; }
+.sin-alertas h2 { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 2px; margin-bottom: 8px; color: var(--text); }
+
+.categoria-bloque { margin-bottom: 40px; }
+
+.categoria-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.categoria-icon { font-size: 20px; }
+
+.categoria-label {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+.categoria-count {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  background: var(--bg3);
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.alerta-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  border-left: 3px solid transparent;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.alerta-card:hover { background: var(--bg3); }
+
+.alerta-titular {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+
+.alerta-detalle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.alerta-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+}
+
+.badge-cadena {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 7px;
+  color: var(--text-muted);
+}
+
+.badge-fuente { color: var(--text-muted); font-style: italic; }
+
+.alerta-link {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+.alerta-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+.historico-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.dia-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  text-decoration: none;
+  display: block;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.dia-card:hover { background: var(--bg3); border-color: var(--accent); }
+
+.dia-fecha {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 18px;
+  letter-spacing: 1px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.dia-alertas { font-size: 12px; color: var(--text-muted); }
+
+.dia-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.dia-sin-alertas .dia-dot { background: var(--border); }
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 20px 32px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+}
+</style>
+</head>
+<body>
+<header class="site-header"><div><div class="site-title">TV ALERTAS</div><div class="site-subtitle">Monitor de televisión española</div></div><a href="../index.html" class="nav-link">← Histórico</a></header>
+<main>
+<div class="fecha-display">DOMINGO 6 DE DICIEMBRE DE 2026</div>
+<div class="resumen-ejecutivo">'¡De viernes!' (Telecinco) lidera el viernes frente al estreno de 'El año que naciste', mientras 'GH VIP 9' sigue cayendo en audiencia y Antena 3 es la cadena más vista del día con un 12,5 %.</div>
+<div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">🎬</span><span class="categoria-label" style="color:#e8c547">Estrenos</span><span class="categoria-count">1</span></div><div class="alerta-card" style="border-left-color:#e8c547"><div class="alerta-titular"><a href="https://www.formulatv.com/noticias/audiencias-viernes-4-diciembre-de-viernes-lidera-138919/" target="_blank" rel="noopener" class="alerta-link">'¡De viernes!' sube y lidera con Blanca Romero frente al estreno de 'El año que naciste'</a></div><div class='alerta-detalle'>Debut de 'El año que naciste' en la noche del viernes 4 de diciembre, en competencia directa con '¡De viernes!' de Telecinco, que lidera la franja.</div><div class="alerta-meta"><span class='badge-cadena'>Varias</span><span class='badge-fuente'>Fórmula TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">⭐</span><span class="categoria-label" style="color:#e847a3">Especiales / Galas</span><span class="categoria-count">3</span></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.dos30.com/actualidad/2026/11/27/debate-a-cuatro-elecciones-29n/" target="_blank" rel="noopener" class="alerta-link">DEBATE A CUATRO – Elecciones 29N</a></div><div class='alerta-detalle'>Debate electoral emitido en Cuatro con motivo de las elecciones del 29N, recogido por DOS30 junto al análisis de la campaña en redes.</div><div class="alerta-meta"><span class='badge-cadena'>Cuatro</span><span class='badge-fuente'>DOS30</span></div></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.dos30.com/actualidad/2026/11/20/cara-a-cara-debate-electoral/" target="_blank" rel="noopener" class="alerta-link">Cara a Cara – Debate electoral</a></div><div class='alerta-detalle'>Cara a cara electoral previo a los comicios del 29N, con seguimiento de DOS30.</div><div class="alerta-meta"><span class='badge-cadena'>Varias</span><span class='badge-fuente'>DOS30</span></div></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.dos30.com/actualidad/2026/11/30/la-campana-electoral-en-redes-sociales/" target="_blank" rel="noopener" class="alerta-link">LA CAMPAÑA ELECTORAL EN REDES SOCIALES</a></div><div class='alerta-detalle'>Análisis del impacto en redes de la campaña electoral y de la cobertura televisiva.</div><div class="alerta-meta"><span class='badge-cadena'>Varias</span><span class='badge-fuente'>DOS30</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">🎙️</span><span class="categoria-label" style="color:#a347e8">Entrevistas</span><span class="categoria-count">3</span></div><div class="alerta-card" style="border-left-color:#a347e8"><div class="alerta-titular"><a href="https://www.20minutos.es/television/juan-val-hormiguero-sobre-quien-sera-nuevo-lider-psoe-estoy-seguro-no-conocemos_7070328_0.html" target="_blank" rel="noopener" class="alerta-link">Juan del Val, en 'El Hormiguero' sobre quién será el nuevo líder del PSOE: "Estoy seguro de que no lo conocemos"</a></div><div class='alerta-detalle'>El escritor opina en 'El Hormiguero' sobre la sucesión en el PSOE.</div><div class="alerta-meta"><span class='badge-cadena'>Antena 3</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#a347e8"><div class="alerta-titular"><a href="https://www.20minutos.es/television/carlo-costanzia-se-sincera-sobre-su-relacion-con-sus-padres-han-pasado-35-anos-creo-que-ya-es-hora-pasar-pagina_7070220_0.html" target="_blank" rel="noopener" class="alerta-link">Carlo Costanzia se sincera sobre su relación con sus padres en '¡De viernes!'</a></div><div class='alerta-detalle'>Entrevista en '¡De viernes!' al novio de Alejandra Rubio; Mar Flores reaccionó después. Contribuye al liderazgo del programa.</div><div class="alerta-meta"><span class='badge-cadena'>Telecinco</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#a347e8"><div class="alerta-titular"><a href="https://www.20minutos.es/television/terelu-campos-se-derrumba-hablar-situacion-que-atraviesa-su-familia-hablo-poco-con-mi-hermana_7070214_0.html" target="_blank" rel="noopener" class="alerta-link">Terelu Campos se derrumba al hablar de la situación que atraviesa su familia en '¡De viernes!'</a></div><div class='alerta-detalle'>Momento emotivo en '¡De viernes!' por la polémica familiar entre Alejandra Rubio y José María Almoguera.</div><div class="alerta-meta"><span class='badge-cadena'>Telecinco</span><span class='badge-fuente'>20minutos TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">📋</span><span class="categoria-label" style="color:#e87347">Cambios de parrilla</span><span class="categoria-count">1</span></div><div class="alerta-card" style="border-left-color:#e87347"><div class="alerta-titular"><a href="https://www.formulatv.com/noticias/audiencias-jueves-3-diciembre-horizonte-andaluz-138912/" target="_blank" rel="noopener" class="alerta-link">'Horizonte' y 'El perro andaluz' se reparten la noche, mientras 'GH VIP' sigue cayendo</a></div><div class='alerta-detalle'>'GH VIP 9' continúa en descenso de audiencia el jueves 3 de diciembre. Cristina Porta ha sido expulsada del reality.</div><div class="alerta-meta"><span class='badge-cadena'>Telecinco</span><span class='badge-fuente'>Fórmula TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">📊</span><span class="categoria-label" style="color:#47e87e">Récords</span><span class="categoria-count">3</span></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://barloventocomunicacion.es/audiencias-diarias/audiencias-04-de-diciembre-2026/" target="_blank" rel="noopener" class="alerta-link">Audiencias 04 de diciembre 2026: Antena 3 Noticias 1 lo más visto y Antena 3 cadena líder</a></div><div class='alerta-detalle'>'Antena 3 Noticias 1' lidera con 1.948.000 espectadores y un 23,1 % de cuota. Antena 3 es la cadena más vista del día con un 12,5 %.</div><div class="alerta-meta"><span class='badge-cadena'>Antena 3</span><span class='badge-fuente'>Barlovento Comunicación</span></div></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://www.formulatv.com/noticias/audiencias-viernes-4-diciembre-de-viernes-lidera-138919/" target="_blank" rel="noopener" class="alerta-link">'¡De viernes!' sube y lidera con Blanca Romero</a></div><div class='alerta-detalle'>El programa sube en audiencia y lidera su franja del viernes frente al estreno de 'El año que naciste'.</div><div class="alerta-meta"><span class='badge-cadena'>Telecinco</span><span class='badge-fuente'>Fórmula TV</span></div></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://www.dos30.com/actualidad/2026/12/01/lo-visto-noviembre-2026/" target="_blank" rel="noopener" class="alerta-link">LO + VISTO NOVIEMBRE 2026</a></div><div class='alerta-detalle'>Balance mensual de los programas más vistos de noviembre, mes con los debates electorales del 29N.</div><div class="alerta-meta"><span class='badge-cadena'>Varias</span><span class='badge-fuente'>DOS30</span></div></div></div>
+</main>
+<footer>Generado automáticamente · Fuentes: Barlovento, Fórmula TV, Vertele, DOS30</footer>
+</body>
+</html>
