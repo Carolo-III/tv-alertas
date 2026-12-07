@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-07",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "'GH VIP 9' alcanza un 10,2% el domingo pero no supera a 'El secreto' ni a la película de La 1, 'Juego de pelotas' se estrena como líder el sábado, y la campaña electoral del 29N sigue generando debates televisivos.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'Juego de pelotas' se estrena como líder frente a 'Malas lenguas noche' y 'The Equalizer 3'",
+        "cadena": "",
+        "detalle": "Debut en la noche del sábado 5 de diciembre con liderazgo de audiencia frente a la competencia. La cadena no se especifica en el titular.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-sabado-5-diciembre-juego-pelotas-138927/"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "DEBATE A CUATRO – Elecciones 29N",
+        "cadena": "Cuatro",
+        "detalle": "Debate electoral emitido en Cuatro con motivo de las elecciones del 29N. Análisis de DOS30.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/27/debate-a-cuatro-elecciones-29n/"
+      },
+      {
+        "titular": "Cara a Cara – Debate electoral",
+        "cadena": "Varias",
+        "detalle": "Debate electoral cara a cara emitido en la antesala de las elecciones. Análisis de DOS30.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/20/cara-a-cara-debate-electoral/"
+      },
+      {
+        "titular": "LA CAMPAÑA ELECTORAL EN REDES SOCIALES",
+        "cadena": "Varias",
+        "detalle": "Repaso de la repercusión social de la campaña electoral televisiva.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/30/la-campana-electoral-en-redes-sociales/"
+      },
+      {
+        "titular": "'GH VIP 9' sanciona a Paloma González por irse de la lengua con un secreto en medio de una bronca con Arturo",
+        "cadena": "Telecinco",
+        "detalle": "Sanción en el reality por revelar un poder especial secreto (sacar a alguien de la nominación). Cadena no indicada explícitamente en el titular.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gh-vip-9-sanciona-paloma-gonzalez-por-irse-lengua-con-un-secreto-medio-una-bronca-con-arturo_7070507_0.html"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Juan del Val, en 'El Hormiguero' sobre quién será el nuevo líder del PSOE: \"Estoy seguro de que no lo conocemos\"",
+        "cadena": "Antena 3",
+        "detalle": "El escritor opina en 'El Hormiguero' sobre la sucesión en el liderazgo del PSOE.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/juan-val-hormiguero-sobre-quien-sera-nuevo-lider-psoe-estoy-seguro-no-conocemos_7070328_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "'GH VIP 9' sube a un 10,2% pero no puede con 'El secreto' y la película de La 1",
+        "cadena": "Telecinco",
+        "detalle": "El domingo 6 de diciembre el reality queda por detrás de 'El secreto' y de la película de La 1 en la lucha de la noche.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-domingo-6-diciembre-ghvip-el-secreto-138928/"
+      }
+    ],
+    "records": [
+      {
+        "titular": "Audiencias 06 de diciembre 2026: Antena 3 Noticias 1 Fin de Semana lo más visto",
+        "cadena": "Antena 3",
+        "detalle": "1.780.000 espectadores y 20,2% de cuota; las temáticas de pago, cadena más vista del día con un 17,5%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-06-de-diciembre-2026/"
+      },
+      {
+        "titular": "Audiencias 05 de diciembre 2026: Antena 3 Noticias 1 Fin de Semana lo más visto",
+        "cadena": "Antena 3",
+        "detalle": "1.901.000 espectadores y 23,3% de cuota; las temáticas de pago, cadena más vista del día con un 17,1%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-05-de-diciembre-2026/"
+      },
+      {
+        "titular": "LO + VISTO NOVIEMBRE 2026",
+        "cadena": "Varias",
+        "detalle": "Balance mensual de los programas más vistos de noviembre, mes marcado por la campaña electoral.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/12/01/lo-visto-noviembre-2026/"
+      }
+    ]
+  }
+}
