@@ -1,0 +1,102 @@
+{
+  "fecha": "2026-12-08",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "Estreno de 'Juego de pelotas' como líder del sábado, 'GH VIP 9' sube al 10,2% sin superar a 'El secreto' ni a la película de La 1, y Rodrigo Vázquez releva a Frank Blanco en 'Atrápame si puedes' por su convalecencia.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'Juego de pelotas' se estrena como líder frente a 'Malas lenguas noche' y 'The Equalizer 3'",
+        "cadena": "",
+        "detalle": "Debut del programa en la noche del sábado 5 de diciembre, con liderazgo de audiencia frente a 'Malas lenguas noche' y 'The Equalizer 3'. La cadena no se especifica en el titular.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-sabado-5-diciembre-juego-pelotas-138927/"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "DEBATE A CUATRO – Elecciones 29N",
+        "cadena": "Cuatro",
+        "detalle": "Debate electoral emitido en Cuatro en el marco de las elecciones del 29N. Es contexto reciente, de finales de noviembre.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/27/debate-a-cuatro-elecciones-29n/"
+      },
+      {
+        "titular": "Cara a Cara – Debate electoral",
+        "cadena": "",
+        "detalle": "Debate electoral cara a cara previo a las elecciones del 29N. Cadena no especificada.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/20/cara-a-cara-debate-electoral/"
+      },
+      {
+        "titular": "LA CAMPAÑA ELECTORAL EN REDES SOCIALES",
+        "cadena": "Varias",
+        "detalle": "Análisis del impacto de la campaña electoral en redes sociales, con contexto de las elecciones del 29N.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/30/la-campana-electoral-en-redes-sociales/"
+      },
+      {
+        "titular": "Lista de nominados a los Globos de Oro 2027: 'La bola negra' hace historia",
+        "cadena": "",
+        "detalle": "Se conocen las nominaciones a los Globos de Oro 2027. Tiene relevancia de actualidad cultural, no es un especial televisivo en sí.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.ecartelera.com/noticias/nominaciones-a-los-globos-de-oro-2027-84147/"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Paz Padilla, en 'El Hormiguero': \"Ya no ligo, con la cara que tengo, no puedo exigir mucho\"",
+        "cadena": "Antena 3",
+        "detalle": "La humorista habló de sus costumbres, del duelo tras quedarse viuda y de su vida sentimental actual.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/paz-padilla-hormiguero-ya-no-ligo-con-cara-que-tengo-no-puedo-exigir-mucho_7070727_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "Rodrigo Vázquez se pone al frente de 'Atrápame si puedes' ante la convalecencia de Frank Blanco",
+        "cadena": "Antena 3",
+        "detalle": "Cambio de presentador en el concurso por la convalecencia de Frank Blanco, que según Vázquez \"volverá pronto\".",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/rodrigo-vazquez-se-pone-frente-atrapame-si-puedes-ante-convalecencia-frank-blanco-esta-bien-volvera-pronto_7070745_0.html"
+      },
+      {
+        "titular": "'GH VIP 9' sanciona a Paloma González por irse de la lengua con un secreto en medio de una bronca con Arturo",
+        "cadena": "Telecinco",
+        "detalle": "Sanción en el reality por revelar que tenía el poder especial de sacar a alguien de la nominación y que había elegido a Arturo.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gh-vip-9-sanciona-paloma-gonzalez-por-irse-lengua-con-un-secreto-medio-una-bronca-con-arturo_7070507_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'GH VIP 9' sube a un 10,2% pero no puede con 'El secreto' y la película de La 1",
+        "cadena": "Telecinco",
+        "detalle": "El reality sube hasta el 10,2% en la noche del domingo 6 de diciembre, pero queda por detrás de 'El secreto' y de la película de La 1.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-domingo-6-diciembre-ghvip-el-secreto-138928/"
+      },
+      {
+        "titular": "Audiencias 06 de diciembre 2026: 'Antena 3 Noticias 1 Fin de Semana' lo más visto",
+        "cadena": "Antena 3",
+        "detalle": "Lidera el día con 1.780.000 espectadores y un 20,2% de cuota. La cadena más vista del día es el conjunto de Temáticas de Pago, con un 17,5%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-06-de-diciembre-2026/"
+      },
+      {
+        "titular": "Audiencias 05 de diciembre 2026: 'Antena 3 Noticias 1 Fin de Semana' lo más visto",
+        "cadena": "Antena 3",
+        "detalle": "Lidera el sábado con 1.901.000 espectadores y un 23,3% de cuota. Las Temáticas de Pago son la cadena más vista, con un 17,1%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-05-de-diciembre-2026/"
+      },
+      {
+        "titular": "LO + VISTO NOVIEMBRE 2026",
+        "cadena": "Varias",
+        "detalle": "Balance mensual de lo más visto en noviembre, mes con debates electorales de por medio.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/12/01/lo-visto-noviembre-2026/"
+      }
+    ]
+  }
+}
