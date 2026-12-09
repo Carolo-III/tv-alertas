@@ -1,0 +1,58 @@
+{
+  "fecha": "2026-12-09",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "Mediaset reorganiza su parrilla tras el desplome de 'Honesty House' (relegado a Infinity) y refuerza 'GH VIP' con una gala semanal más, mientras Atresmedia prepara una retransmisión navideña conjunta entre Antena 3, La Sexta y Onda Cero.",
+  "alertas": {
+    "estrenos": [],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Atresmedia presenta 'El sabor de una Navidad a lo Grande' con una retransmisión inédita entre Antena 3, La Sexta y Onda Cero",
+        "cadena": "Antena 3 / laSexta",
+        "detalle": "Especial navideño multiplataforma de Atresmedia con emisión simultánea en televisión y radio.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/atresmedia-presenta-sabor-una-navidad-grande-con-una-retransmision-inedita-entre-antena-3-sexta-onda-cero_7071379_0.html"
+      }
+    ],
+    "entrevistas": [],
+    "parrilla": [
+      {
+        "titular": "Mediaset relega 'Honesty House' a Infinity y 'GH VIP' tendrá una gala semanal más",
+        "cadena": "Telecinco / Mediaset (Infinity)",
+        "detalle": "Movimiento estratégico: 'Honesty House' sale de la cadena principal tras su mal rendimiento y 'GH VIP' gana una gala más a la semana.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/mediaset-relega-honesty-house-infinity-gh-vip-tendra-una-gala-semanal-mas_7071261_0.html"
+      },
+      {
+        "titular": "Rodrigo Vázquez se pone al frente de 'Atrápame si puedes' ante la convalecencia de Frank Blanco",
+        "cadena": "Telecinco",
+        "detalle": "Cambio temporal de presentador en 'Atrápame si puedes' por la convalecencia de Frank Blanco, que según se informa volverá pronto.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/rodrigo-vazquez-se-pone-frente-atrapame-si-puedes-ante-convalecencia-frank-blanco-esta-bien-volvera-pronto_7070745_0.html"
+      },
+      {
+        "titular": "Marta Riesco asume nuevamente las riendas de 'El sótano' ante la ausencia de María Patiño",
+        "cadena": "Telecinco",
+        "detalle": "Sustitución temporal en la presentación de 'El sótano' por la ausencia de María Patiño.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/marta-riesco-asume-nuevamente-las-riendas-sotano-ante-ausencia-maria-patino-me-toca-sustituirla_7069960_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'El escondite' y 'En tierra lejana' se reparten la noche y 'Honesty House' se desploma",
+        "cadena": "Telecinco / Varias",
+        "detalle": "Audiencias del lunes 7 de diciembre: 'Honesty House' cae con fuerza, lo que explica su relegación a Infinity. Antena 3 Noticias 1 fue lo más visto del día con 2.111.000 espectadores y un 23,7 %, y Antena 3 fue la cadena líder con un 13 %.",
+        "fuente": "Fórmula TV / Barlovento Comunicación",
+        "url": "https://www.formulatv.com/noticias/audiencias-lunes-7-diciembre-escondite-honesty-138938/"
+      },
+      {
+        "titular": "'La cena de los idiotas' y 'En tierra lejana' se reparten la noche del martes",
+        "cadena": "Varias",
+        "detalle": "Audiencias del martes 8 de diciembre: Antena 3 Noticias 1 lo más visto con 1.953.000 espectadores (21,5 %), y las temáticas de pago, líderes del día con un 16 % de cuota.",
+        "fuente": "Fórmula TV / Barlovento Comunicación",
+        "url": "https://www.formulatv.com/noticias/audiencias-martes-8-diciembre-la-cena-los-idiotas-138939/"
+      }
+    ]
+  }
+}
