@@ -1,0 +1,123 @@
+{
+  "fecha": "2026-12-10",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "'Hitster' debuta líder con un 12,1% en La 1, Mediaset reorganiza 'GH VIP' con una gala semanal más y relega 'Honesty House' a Infinity, y Atresmedia prepara unas Campanadas con sorteo de 100.000 euros.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'Hitster: el juego de los grandes éxitos' se estrena líder con un 12,1% en La 1",
+        "cadena": "La 1",
+        "detalle": "El nuevo concurso musical debuta como lo más visto de su franja en la noche del miércoles 9 de diciembre.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-9-diciembre-estreno-hitster-138949/"
+      },
+      {
+        "titular": "Atresmedia sorteará 100.000 euros en directo durante las Campanadas de Cristina Pedroche y Alberto Chicote",
+        "cadena": "Antena 3",
+        "detalle": "El grupo estrena 'Campanadas a lo Grande', un concurso para espectadores durante la retransmisión de Nochevieja.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/atresmedia-sorteara-100-000-euros-directo-durante-las-campanadas-cristina-pedroche-alberto-chicote_7071927_0.html"
+      },
+      {
+        "titular": "Atresmedia presenta 'El sabor de una Navidad a lo Grande' con una retransmisión inédita entre Antena 3, La Sexta y Onda Cero",
+        "cadena": "Antena 3",
+        "detalle": "Propuesta navideña conjunta e inédita entre Antena 3, laSexta y Onda Cero.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/atresmedia-presenta-sabor-una-navidad-grande-con-una-retransmision-inedita-entre-antena-3-sexta-onda-cero_7071379_0.html"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Atresmedia presenta 'El sabor de una Navidad a lo Grande' con una retransmisión inédita entre Antena 3, La Sexta y Onda Cero",
+        "cadena": "Varias",
+        "detalle": "Especial navideño multicadena y multimedia del grupo Atresmedia.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/atresmedia-presenta-sabor-una-navidad-grande-con-una-retransmision-inedita-entre-antena-3-sexta-onda-cero_7071379_0.html"
+      },
+      {
+        "titular": "Atresmedia sorteará 100.000 euros en directo durante las Campanadas de Cristina Pedroche y Alberto Chicote",
+        "cadena": "Antena 3",
+        "detalle": "Las Campanadas de Nochevieja de Antena 3 incorporan un concurso con premio en directo.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/atresmedia-sorteara-100-000-euros-directo-durante-las-campanadas-cristina-pedroche-alberto-chicote_7071927_0.html"
+      },
+      {
+        "titular": "RTVE lanza su campaña de Navidad con un mensaje conciliador y sin David Broncano",
+        "cadena": "La 1",
+        "detalle": "Campaña navideña de RTVE con los rostros de la cadena pública, sin Broncano.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/rtve-lanza-su-campana-navidad-con-un-mensaje-conciliador-sin-david-broncano-que-nos-une-merece-celebrarse_7071571_0.html"
+      },
+      {
+        "titular": "DEBATE A CUATRO – Elecciones 29N",
+        "cadena": "Cuatro",
+        "detalle": "Debate electoral emitido por Cuatro en el contexto de las elecciones del 29N, con análisis de Dos30.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/27/debate-a-cuatro-elecciones-29n/"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Almeida bromea con la jubilación del Gran Wyoming en 'El Intermedio'",
+        "cadena": "laSexta",
+        "detalle": "El alcalde de Madrid, José Luis Martínez-Almeida, charló con Isma Juárez en la presentación del libro de Ayuso.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/almeida-bromea-con-jubilacion-gran-wyoming-intermedio-me-has-mentido-yo-le-sigo-viendo_7071686_0.html"
+      },
+      {
+        "titular": "Blanca Suárez cuenta en 'El Hormiguero' una de sus aficiones más curiosas",
+        "cadena": "Antena 3",
+        "detalle": "Blanca Suárez y Mario Casas visitan el programa para presentar 'En nombre de otro'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/blanca-suarez-cuenta-hormiguero-una-sus-aficiones-mas-curiosas-se-podria-decir-que-soy-experta-roscones-reyes_7071440_0.html"
+      },
+      {
+        "titular": "La confesión de Nativel Preciado en 'La Revuelta' sobre su enganche a los videojuegos",
+        "cadena": "La 1",
+        "detalle": "La periodista visita a David Broncano para presentar su libro sobre la Transición.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/confesion-nativel-preciado-revuelta-sobre-su-enganche-los-videojuegos-con-tetris-tuve-tendinitis_7071439_0.html"
+      },
+      {
+        "titular": "Broncano muestra en 'La Revuelta' su lado más fan con la visita de Supersubmarina",
+        "cadena": "La 1",
+        "detalle": "El grupo Supersubmarina visita 'La Revuelta'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/broncano-muestra-revuelta-su-lado-mas-fan-con-visita-supersubmarina-he-ido-veros-con-35-personas-publico_7072008_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "Mediaset relega 'Honesty House' a Infinity y 'GH VIP' tendrá una gala semanal más",
+        "cadena": "Telecinco",
+        "detalle": "Movimiento estratégico en Mediaset: 'Honesty House' pasa a Infinity y 'GH VIP' suma una gala semanal.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/mediaset-relega-honesty-house-infinity-gh-vip-tendra-una-gala-semanal-mas_7071261_0.html"
+      },
+      {
+        "titular": "Marta Riesco asume nuevamente las riendas de 'El sótano' ante la ausencia de María Patiño",
+        "cadena": "Telecinco",
+        "detalle": "Cambio de presentadora en 'El sótano' por ausencia de María Patiño.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/marta-riesco-asume-nuevamente-las-riendas-sotano-ante-ausencia-maria-patino-me-toca-sustituirla_7069960_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'Hitster: el juego de los grandes éxitos' se estrena líder con un 12,1% en La 1",
+        "cadena": "La 1",
+        "detalle": "Debut con liderazgo de audiencia, con un 12,1% de cuota.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-9-diciembre-estreno-hitster-138949/"
+      },
+      {
+        "titular": "Audiencias 09 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "'Antena 3 Noticias 1' fue lo más visto del día con 1.931.000 espectadores y un 22,2% de cuota. Las temáticas de pago fueron el conjunto más visto, con un 13,1%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-09-de-diciembre-2026/"
+      }
+    ]
+  }
+}
