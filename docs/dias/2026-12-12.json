@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-12",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "'Hitster' se estrena líder con un 12,1% en La 1, 'El perro andaluz' lidera el jueves con un 14% y Atresmedia prepara 'Campanadas a lo Grande' con 100.000 € en directo para Nochevieja.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'Hitster: el juego de los grandes éxitos' se estrena líder con un 12,1% en La 1",
+        "cadena": "La 1",
+        "detalle": "Debut del concurso musical el miércoles 9 de diciembre, con liderazgo de audiencia en su estreno.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-9-diciembre-estreno-hitster-138949/"
+      },
+      {
+        "titular": "Atresmedia sorteará 100.000 euros en directo durante las Campanadas de Cristina Pedroche y Alberto Chicote",
+        "cadena": "Antena 3",
+        "detalle": "El grupo estrena el concurso 'Campanadas a lo Grande', que dará un premio de 100.000 € a un espectador durante la retransmisión de Nochevieja.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/atresmedia-sorteara-100-000-euros-directo-durante-las-campanadas-cristina-pedroche-alberto-chicote_7071927_0.html"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Atresmedia sorteará 100.000 euros en directo durante las Campanadas de Cristina Pedroche y Alberto Chicote",
+        "cadena": "Antena 3",
+        "detalle": "Los datos de Nochevieja ya apuntan a una competencia fuerte por las Campanadas, con Pedroche y Chicote y un sorteo en directo como gancho.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/atresmedia-sorteara-100-000-euros-directo-durante-las-campanadas-cristina-pedroche-alberto-chicote_7071927_0.html"
+      },
+      {
+        "titular": "Tensión y lacrimógena despedida en la última expulsión de 'GH VIP': \"Mi mente ya no podía más\"",
+        "cadena": "Telecinco",
+        "detalle": "Gala de expulsión de 'GH VIP' con la salida de Paloma González y votos ciegos de tres nominados; uno de ellos reunió el 55,6 %.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/tension-lacrimogena-despedida-ultima-expulsion-gh-vip-mi-mente-ya-no-podia-mas_7072039_0.html"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Karlos Arguiñano presume en 'El Hormiguero' de su forma física a sus 78 años: \"Me pongo los calcetines de pie\"",
+        "cadena": "Antena 3",
+        "detalle": "El chef visita a Pablo Motos para presentar 'El gran libro de Karlos Arguiñano'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/karlos-arguinano-presume-hormiguero-su-forma-fisica-sus-78-anos-me-pongo-los-calcetines-pie_7072009_0.html"
+      },
+      {
+        "titular": "Ana Belén aplaude a la primera directora de la RAE con un recordatorio feminista",
+        "cadena": "",
+        "detalle": "Ana Belén, invitada en 'El perro andaluz', el programa más visto del jueves 10 con un 14%.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/ana-belen-aplaude-primera-directora-rae-con-un-recordatorio-feminista-nosotras-no-se-nos-ha-regalado-nada_7072033_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "Alipio Gutiérrez se despide de Telemadrid tras 37 años en antena",
+        "cadena": "Telemadrid",
+        "detalle": "Salida de uno de los rostros más veteranos de la televisión autonómica madrileña (FORTA).",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/alipio-gutierrez-se-despide-telemadrid-tras-37-anos-antena-informacion-local-es-clave-para-vida-las-personas_7072378_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'El perro andaluz' lidera con un 14% frente a 'GH VIP' y 'Horizonte'",
+        "cadena": "",
+        "detalle": "Liderazgo del jueves 10 de diciembre en la franja de máxima audiencia, por delante de 'GH VIP' y 'Horizonte'.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-jueves-10-diciembre-perro-andaluz-138956/"
+      },
+      {
+        "titular": "'Hitster: el juego de los grandes éxitos' se estrena líder con un 12,1% en La 1",
+        "cadena": "La 1",
+        "detalle": "Estreno líder de su franja con un 12,1% el miércoles 9 de diciembre.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-9-diciembre-estreno-hitster-138949/"
+      },
+      {
+        "titular": "Audiencias 10 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "Antena 3 fue la cadena más vista del día con un 13,4 %. 'Antena 3 Noticias 1' fue lo más visto con 2.069.000 espectadores y un 23,7 %.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-10-de-diciembre-2026/"
+      }
+    ]
+  }
+}
