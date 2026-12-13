@@ -1,0 +1,73 @@
+{
+  "fecha": "2026-12-13",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "Final de 'Drag Race España' y semifinal de 'La Voz' como hitos de la semana, con 'Juego de pelotas' liderando el sábado (10,8%) y las Campos centrando el debate televisivo.",
+  "alertas": {
+    "estrenos": [],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Sorny, la nueva superestrella drag de España: final de la sexta edición de 'Drag Race España'",
+        "cadena": "Atresplayer / Atresmedia",
+        "detalle": "La sexta edición de 'Drag Race España' llegó a su final este domingo, con Sorny como ganadora.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/sorny-nueva-superestrella-drag-espana-va-para-las-circas-resto-los-pronombres-vivos_7072889_0.html"
+      },
+      {
+        "titular": "Lola Índigo rompe a llorar al escuchar a una participante de 'La Voz' en la segunda Semifinal del concurso",
+        "cadena": "Antena 3",
+        "detalle": "La segunda semifinal de 'La Voz' deja momentos virales con Irene Molina, del equipo de Lola Índigo, antes de la gran final.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/lola-indigo-rompe-llorar-escuchar-una-participante-voz-interpretar-se-nos-rompio-amor-que-barbaridad_7072689_0.html"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "José María Almoguera señala a Terelu Campos por no dar la cara por Carmen Borrego",
+        "cadena": "",
+        "detalle": "Almoguera lamenta que su tía no defendiese a su madre durante la entrevista de Carlo Costanzia; continúa el conflicto familiar en los platós.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/jose-maria-almoguera-senala-terelu-campos-por-no-dar-cara-por-carmen-borrego-por-eso-estoy-aqui-sentado_7072660_0.html"
+      },
+      {
+        "titular": "Carmen Borrego rompe su silencio y confiesa en qué punto se encuentra su relación con Terelu Campos",
+        "cadena": "",
+        "detalle": "Borrego asegura llevar un año distanciada de su hermana; contenido de alto interés mediático en programas del corazón.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/carmen-borrego-rompe-su-silencio-confiesa-que-punto-se-encuentra-su-relacion-con-terelu-campos-ahora-voy-ser-mas-libre_7072677_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "Sandra Golpe, ausente de 'Antena 3 Noticias' por una gripe con afonía total",
+        "cadena": "Antena 3",
+        "detalle": "La presentadora se aparta unos días del informativo por motivos de salud.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/sandra-golpe-ausente-antena-3-noticias-revela-motivo-me-ha-obligado-parar_7072817_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'Juego de pelotas' mantiene el liderazgo con un 10,8% frente a 'Malas lenguas' y 'Endgame'",
+        "cadena": "Varias",
+        "detalle": "Audiencias del sábado 12 de diciembre: 'Juego de pelotas' lidera en el prime time con un 10,8%.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-sabado-12-diciembre-juego-pelotas-138969/"
+      },
+      {
+        "titular": "'¡De viernes!' mantiene el liderazgo con las Campos frente a la semifinal de 'La voz'",
+        "cadena": "Telecinco / Antena 3",
+        "detalle": "El viernes 11, 'De viernes' con las Campos lidera la noche frente a la semifinal de 'La Voz'.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-viernes-11-diciembre-de-viernes-138963/"
+      },
+      {
+        "titular": "Audiencias 12 de diciembre 2026: 'Antena 3 Noticias 1 Fin de Semana' lo más visto con 1.683.000 espectadores y 21,2%",
+        "cadena": "Antena 3",
+        "detalle": "El informativo lidera el día; la cadena más vista del día es el conjunto de Temáticas de Pago con un 16,1%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-12-de-diciembre-2026/"
+      }
+    ]
+  }
+}
