@@ -1,0 +1,137 @@
+{
+  "fecha": "2026-12-15",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "'Indiana Jones' lidera el domingo con un 12,5% mientras 'GH VIP 9' sigue cayendo (8,6%) y anuncia un fichaje famoso; 'Drag Race España' cierra su sexta edición y los Premios Iris 2026 ya tienen favoritas.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'GH VIP 9' zanja los rumores de cierre y anuncia una sorpresa para Tres Cantos: \"¡Alguien famoso llega a la casa!\"",
+        "cadena": "Telecinco",
+        "detalle": "Un concursante famoso entrará casi un mes después del arranque, sustituirá a Paloma González y conocerá todas las tramas. Telecinco intenta frenar la caída de audiencia.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gh-vip-9-zanja-los-rumores-cierre-anuncia-una-sorpresa-para-tres-cantos-alguien-famoso-llega-casa_7072924_0.html"
+      },
+      {
+        "titular": "Enzo Vogrincic y Bayona presentan en 'La Revuelta' la serie documental 'Más allá de la sociedad'",
+        "cadena": "La 1",
+        "detalle": "Promoción de la nueva serie documental sobre el accidente aéreo del vuelo 571 en los Andes, en el programa de Broncano.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/enzo-vogrincic-recuerda-revuelta-accidente-que-sufrio-durante-rodaje-sociedad-nieve-me-dio-ojo_7073440_0.html"
+      },
+      {
+        "titular": "Todo lo bueno que ha traído 'El Escondite' a TVE",
+        "cadena": "La 1",
+        "detalle": "Análisis de los programas de TVE que recuperan el espectáculo escénico.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/todo-bueno-que-ha-traido-escondite-tve_7073017_3.html"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Sorny, la nueva superestrella drag de España: final de la sexta edición de 'Drag Race España'",
+        "cadena": "",
+        "detalle": "La sexta edición del talent llegó a su final el domingo y proclamó ganadora a Sorny.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/sorny-nueva-superestrella-drag-espana-va-para-las-circas-resto-los-pronombres-vivos_7072889_0.html"
+      },
+      {
+        "titular": "'Anatomía de un instante', 'La isla de las tentaciones' y 'La Ruta', las grandes favoritas de los Premios Iris 2026",
+        "cadena": "Varias",
+        "detalle": "Se conocen las favoritas de los premios de la Academia de Televisión.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/anatomia-un-instante-isla-las-tentaciones-ruta-las-grandes-favoritas-los-premios-iris-2026_7073281_0.html"
+      },
+      {
+        "titular": "'Cuarto Milenio' lee el diario íntimo del papa Francisco y repasa las supuestas visitas del diablo",
+        "cadena": "Cuatro",
+        "detalle": "Entrega especial del programa dedicada al diario íntimo del papa Francisco.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/cuarto-milenio-lee-diario-intimo-papa-francisco-repasa-las-supuestas-visitas-que-le-hizo-diablo-vi-senti-su-voz_7072925_0.html"
+      },
+      {
+        "titular": "El dramático relato de Laura en 'Salvados' tras abandonar la clausura",
+        "cadena": "laSexta",
+        "detalle": "Reportaje de Salvados con testimonio de una joven que dejó la clausura religiosa.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/dramatico-relato-laura-salvados-tras-abandonar-clausura-las-monjas-siempre-estan-contentas_7072923_0.html"
+      },
+      {
+        "titular": "Debate a Cuatro – Elecciones 29N y Cara a Cara – Debate electoral",
+        "cadena": "Cuatro",
+        "detalle": "Cobertura televisiva de la campaña y los debates electorales de noviembre (elecciones del 29N).",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/27/debate-a-cuatro-elecciones-29n/"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Dani Martín homenajea a su padre en 'El Hormiguero'",
+        "cadena": "Antena 3",
+        "detalle": "El cantante visitó el programa de Pablo Motos para presentar su nueva canción dedicada a su padre fallecido.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/dani-martin-homenajea-su-padre-hormiguero-su-muerte-me-ha-ensenado-todas-las-mananas-dar-las-gracias-por-todo_7073441_0.html"
+      },
+      {
+        "titular": "Karla Sofía Gascón responde a las críticas por su entrevista en 'La Revuelta'",
+        "cadena": "La 1",
+        "detalle": "La actriz habla de una campaña de odio tras su paso por el programa de Broncano; la polémica mantiene el foco sobre el espacio.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/karla-sofia-gascon-responde-las-criticas-por-su-entrevista-revuelta-van-por-mi-tienen-tomada-conmigo_7072977_0.html"
+      },
+      {
+        "titular": "Wyoming, a punto de despedirse de la televisión, se enfrenta a un vídeo de sus chistes de los 90",
+        "cadena": "",
+        "detalle": "El presentador habla de su cambio de pensamiento ante sus antiguos chistes machistas y de su inminente despedida.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/reaccion-wyoming-sus-chistes-machistas-los-anos-90-me-he-transformado-como-individuo_7072959_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "Wyoming, a punto de despedirse de la televisión",
+        "cadena": "laSexta",
+        "detalle": "Se aproxima la salida de pantalla del presentador, lo que implica un posible cambio en la parrilla.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/reaccion-wyoming-sus-chistes-machistas-los-anos-90-me-he-transformado-como-individuo_7072959_0.html"
+      },
+      {
+        "titular": "'GH VIP 9' zanja los rumores de cierre",
+        "cadena": "Telecinco",
+        "detalle": "Telecinco desmiente el cierre del reality pese a la caída de audiencia.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gh-vip-9-zanja-los-rumores-cierre-anuncia-una-sorpresa-para-tres-cantos-alguien-famoso-llega-casa_7072924_0.html"
+      },
+      {
+        "titular": "Los precedentes que ha sentado la última legislatura en RTVE",
+        "cadena": "RTVE",
+        "detalle": "Análisis sobre la radiotelevisión pública en tiempos polarizados.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/los-precedentes-que-ha-sentado-ultima-legislatura-rtve_7070684_3.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'Indiana Jones' lidera con un 12,5%, mientras 'GH VIP 9' sigue cayendo y anota un 8,6%",
+        "cadena": "Varias",
+        "detalle": "La película lidera el domingo 13 de diciembre; 'GH VIP 9' continúa su tendencia a la baja.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-domingo-13-diciembre-indiana-jones-138975/"
+      },
+      {
+        "titular": "Audiencias 13 de diciembre 2026: Antena 3 Noticias 1 Fin de Semana, lo más visto",
+        "cadena": "Antena 3",
+        "detalle": "1.709.000 espectadores y 18,4% de cuota; las temáticas de pago, la cadena más vista del día con un 16,9%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-13-de-diciembre-2026/"
+      },
+      {
+        "titular": "'Juego de pelotas' mantiene el liderazgo con un 10,8% frente a 'Malas lenguas' y 'Endgame'",
+        "cadena": "Varias",
+        "detalle": "Datos de audiencia del sábado 12 de diciembre.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-sabado-12-diciembre-juego-pelotas-138969/"
+      }
+    ]
+  }
+}
