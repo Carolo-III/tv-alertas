@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>TV Alertas — Jueves 17 de diciembre de 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0a0a0b;
+  --bg2: #111113;
+  --bg3: #1a1a1d;
+  --border: #2a2a2e;
+  --text: #e8e8ec;
+  --text-muted: #6b6b78;
+  --accent: #e8c547;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+  padding: 20px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  background: rgba(10,10,11,0.95);
+  backdrop-filter: blur(8px);
+  z-index: 100;
+}
+
+.site-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 24px;
+  letter-spacing: 2px;
+  color: var(--accent);
+}
+
+.site-subtitle {
+  font-size: 12px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+}
+.nav-link:hover { color: var(--accent); }
+
+main { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+
+.fecha-display {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px;
+  letter-spacing: 3px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.resumen-ejecutivo {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+  padding-left: 16px;
+  border-left: 3px solid var(--accent);
+}
+
+.sin-alertas {
+  text-align: center;
+  padding: 80px 24px;
+  color: var(--text-muted);
+}
+
+.sin-alertas .icon { font-size: 48px; margin-bottom: 16px; }
+.sin-alertas h2 { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 2px; margin-bottom: 8px; color: var(--text); }
+
+.categoria-bloque { margin-bottom: 40px; }
+
+.categoria-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.categoria-icon { font-size: 20px; }
+
+.categoria-label {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+.categoria-count {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  background: var(--bg3);
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.alerta-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  border-left: 3px solid transparent;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.alerta-card:hover { background: var(--bg3); }
+
+.alerta-titular {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+
+.alerta-detalle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.alerta-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+}
+
+.badge-cadena {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 7px;
+  color: var(--text-muted);
+}
+
+.badge-fuente { color: var(--text-muted); font-style: italic; }
+
+.alerta-link {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+.alerta-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+.historico-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.dia-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  text-decoration: none;
+  display: block;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.dia-card:hover { background: var(--bg3); border-color: var(--accent); }
+
+.dia-fecha {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 18px;
+  letter-spacing: 1px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.dia-alertas { font-size: 12px; color: var(--text-muted); }
+
+.dia-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.dia-sin-alertas .dia-dot { background: var(--border); }
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 20px 32px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+}
+</style>
+</head>
+<body>
+<header class="site-header"><div><div class="site-title">TV ALERTAS</div><div class="site-subtitle">Monitor de televisión española</div></div><a href="../index.html" class="nav-link">← Histórico</a></header>
+<main>
+<div class="fecha-display">JUEVES 17 DE DICIEMBRE DE 2026</div>
+<div class="resumen-ejecutivo">La Copa del Rey en La 1 (Zaragoza-Barcelona) supera los 2 millones, 'Hitster' cae en su segunda entrega frente a 'La Mesa' en Antena 3, y se anuncian las Campanadas de Canal Sur y RTVE junto con las precampanadas de Neox.</div>
+<div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">🎬</span><span class="categoria-label" style="color:#e8c547">Estrenos</span><span class="categoria-count">3</span></div><div class="alerta-card" style="border-left-color:#e8c547"><div class="alerta-titular"><a href="https://www.20minutos.es/television/eduardo-navarrete-pilar-vidal-presentaran-las-precampanadas-neox-que-contara-tambien-con-un-especial-club-flo_7074252_0.html" target="_blank" rel="noopener" class="alerta-link">Eduardo Navarrete y Pilar Vidal presentarán las precampanadas de Neox, con especial de 'El club de Flo'</a></div><div class='alerta-detalle'>Despedirán el año un día antes, tras la emisión del programa de monólogos de Florentino Fernández.</div><div class="alerta-meta"><span class='badge-cadena'>Neox</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e8c547"><div class="alerta-titular"><a href="https://www.20minutos.es/television/silvia-abril-presentacion-temporada-navidena-rtve-nos-vamos-gozar-segunda-va-vencida_7074371_0.html" target="_blank" rel="noopener" class="alerta-link">Silvia Abril, en la presentación de la temporada navideña de RTVE: "A la segunda va la vencida"</a></div><div class='alerta-detalle'>RTVE presenta su programación navideña, con Silvia Abril repitiendo en un formato de la temporada.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e8c547"><div class="alerta-titular"><a href="https://www.20minutos.es/television/sonia-monroy-representante-espanola-los-beast-games-3-concurso-youtuber-mrbeast-que-se-hara-coliseo-roma_7074700_0.html" target="_blank" rel="noopener" class="alerta-link">Sonia Monroy, representante española de los 'Beast Games 3', el concurso de MrBeast en el Coliseo de Roma</a></div><div class='alerta-detalle'>Reality de Prime Video con representantes de casi 200 países y cinco millones de dólares en juego; competencia de plataformas.</div><div class="alerta-meta"><span class='badge-cadena'>Prime Video</span><span class='badge-fuente'>20minutos TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">⚽</span><span class="categoria-label" style="color:#47c5e8">Deportes</span><span class="categoria-count">2</span></div><div class="alerta-card" style="border-left-color:#47c5e8"><div class="alerta-titular"><a href="https://www.formulatv.com/noticias/audiencias-martes-15-diciembre-copa-del-rey-la-1-138993/" target="_blank" rel="noopener" class="alerta-link">El Zaragoza - Barcelona de la Copa del Rey supera los 2 millones en La 1</a></div><div class='alerta-detalle'>Retransmisión de Copa del Rey con 2.139.000 espectadores y 16,6% de cuota; lo más visto del martes 15.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>Fórmula TV</span></div></div><div class="alerta-card" style="border-left-color:#47c5e8"><div class="alerta-titular"><a href="https://barloventocomunicacion.es/audiencias-diarias/la-nueva-economia-de-los-derechos-deportivos/" target="_blank" rel="noopener" class="alerta-link">La nueva economía de los derechos deportivos</a></div><div class='alerta-detalle'>Las plataformas de streaming elevan la cotización de los derechos deportivos; varias fuentes apuntan a que Netflix ha adquirido derechos.</div><div class="alerta-meta"><span class='badge-cadena'>Varias</span><span class='badge-fuente'>Barlovento Comunicación</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">⭐</span><span class="categoria-label" style="color:#e847a3">Especiales / Galas</span><span class="categoria-count">3</span></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.20minutos.es/television/maria-casado-fernando-garcia-mena-presentaran-las-campanadas-canal-sur-desde-ceuta_7074485_0.html" target="_blank" rel="noopener" class="alerta-link">María Casado y Fernando García Mena presentarán las Campanadas de Canal Sur desde Ceuta</a></div><div class='alerta-detalle'>Campanadas autonómicas retransmitidas desde Ceuta, con colaboración de la ciudad autónoma.</div><div class="alerta-meta"><span class='badge-cadena'>Canal Sur</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.20minutos.es/television/kira-miro-toni-acosta-llevaran-las-campanadas-canarias-toda-espana-rtve_7074342_0.html" target="_blank" rel="noopener" class="alerta-link">Kira Miró y Toni Acosta llevarán las Campanadas canarias a toda España en RTVE</a></div><div class='alerta-detalle'>Despedirán el año desde la plaza de Santa Ana de Las Palmas de Gran Canaria.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.ecartelera.com/noticias/nominaciones-premios-goya-2027-84158/" target="_blank" rel="noopener" class="alerta-link">Nominaciones a los Goya 2027: 'La bola negra' iguala el récord de 'El buen patrón' con 20 candidaturas</a></div><div class='alerta-detalle'>Los Goya son un evento clave de la parrilla televisiva; 'La bola negra' empata el récord de nominaciones.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>Fórmula TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">🎙️</span><span class="categoria-label" style="color:#a347e8">Entrevistas</span><span class="categoria-count">3</span></div><div class="alerta-card" style="border-left-color:#a347e8"><div class="alerta-titular"><a href="https://www.20minutos.es/television/pablo-alboran-advierte-hormiguero-sobre-los-peligros-inteligencia-artificial-me-preocupa-que-nos-quite-creatividad_7074529_0.html" target="_blank" rel="noopener" class="alerta-link">Pablo Alborán advierte en 'El Hormiguero' sobre los peligros de la inteligencia artificial</a></div><div class='alerta-detalle'>El cantante presentó su disco 'Sinfónico' en el programa de Pablo Motos.</div><div class="alerta-meta"><span class='badge-cadena'>Antena 3</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#a347e8"><div class="alerta-titular"><a href="https://www.20minutos.es/television/insolita-respuesta-eduard-fernandez-revuelta-pregunta-sexo-algun-polvo-eche-2003-creo-que-fue_7074530_0.html" target="_blank" rel="noopener" class="alerta-link">Eduard Fernández en 'La Revuelta' presenta 'Matar a un oso'</a></div><div class='alerta-detalle'>El actor visitó el programa de David Broncano para presentar su serie.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#a347e8"><div class="alerta-titular"><a href="https://www.20minutos.es/television/joaquin-torres-superviviente-accidente-urda-ante-vuelta-ave-madrid-andalucia-vuelvo-ese-cuarto-oscuro_7074550_0.html" target="_blank" rel="noopener" class="alerta-link">Joaquín Torres, superviviente del accidente de Urda, en 'La Mesa'</a></div><div class='alerta-detalle'>Testimonio del superviviente del choque con 69 víctimas mortales ante la vuelta del AVE Madrid-Andalucía.</div><div class="alerta-meta"><span class='badge-cadena'>Antena 3</span><span class='badge-fuente'>20minutos TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">📋</span><span class="categoria-label" style="color:#e87347">Cambios de parrilla</span><span class="categoria-count">2</span></div><div class="alerta-card" style="border-left-color:#e87347"><div class="alerta-titular"><a href="https://www.20minutos.es/television/septima-gana-su-primera-batalla-judicial-pero-supremo-aun-puede-obligarla-dejar-emitir-tdt_7074106_0.html" target="_blank" rel="noopener" class="alerta-link">La Séptima gana su primera batalla judicial, pero el Supremo aún puede obligarla a dejar de emitir en la TDT</a></div><div class='alerta-detalle'>El Supremo podría revertir la concesión de licencia, en un proceso que puede alargarse años.</div><div class="alerta-meta"><span class='badge-cadena'>La Séptima</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e87347"><div class="alerta-titular"><a href="https://www.20minutos.es/television/vieja-tactica-exito-telecinco-que-se-ha-quedado-obsoleta-no-copien_7073459_3.html" target="_blank" rel="noopener" class="alerta-link">La vieja táctica del éxito de Telecinco que se ha quedado obsoleta</a></div><div class='alerta-detalle'>Análisis de los cambios en la retroalimentación que era clave en la estrategia de la cadena.</div><div class="alerta-meta"><span class='badge-cadena'>Telecinco</span><span class='badge-fuente'>20minutos TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">📊</span><span class="categoria-label" style="color:#47e87e">Récords</span><span class="categoria-count">3</span></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://www.formulatv.com/noticias/audiencias-miercoles-16-diciembre-hitster-la-mesa-139002/" target="_blank" rel="noopener" class="alerta-link">'Hitster' cae en su segunda entrega y se ve superado por 'La Mesa' en Antena 3</a></div><div class='alerta-detalle'>Caída de audiencia del programa en su segunda emisión, superado por 'La Mesa'.</div><div class="alerta-meta"><span class='badge-cadena'>Antena 3</span><span class='badge-fuente'>Fórmula TV</span></div></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://barloventocomunicacion.es/audiencias-diarias/audiencias-16-de-diciembre-2026/" target="_blank" rel="noopener" class="alerta-link">Audiencias 16 de diciembre 2026: Antena 3 Noticias 1 lo más visto</a></div><div class='alerta-detalle'>1.964.000 espectadores y 22,4% de cuota; Antena 3 cadena líder del día con 13,3%.</div><div class="alerta-meta"><span class='badge-cadena'>Antena 3</span><span class='badge-fuente'>Barlovento Comunicación</span></div></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://barloventocomunicacion.es/audiencias-diarias/audiencias-15-de-diciembre-2026/" target="_blank" rel="noopener" class="alerta-link">Audiencias 15 de diciembre 2026: Copa del Rey en La 1 lo más visto</a></div><div class='alerta-detalle'>2.139.000 espectadores y 16,6%; Antena 3 cadena más vista del día con 13,5%.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>Barlovento Comunicación</span></div></div></div>
+</main>
+<footer>Generado automáticamente · Fuentes: Barlovento, Fórmula TV, Vertele, DOS30</footer>
+</body>
+</html>

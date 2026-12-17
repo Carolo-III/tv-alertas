@@ -1,0 +1,131 @@
+{
+  "fecha": "2026-12-17",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "La Copa del Rey en La 1 (Zaragoza-Barcelona) supera los 2 millones, 'Hitster' cae en su segunda entrega frente a 'La Mesa' en Antena 3, y se anuncian las Campanadas de Canal Sur y RTVE junto con las precampanadas de Neox.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "Eduardo Navarrete y Pilar Vidal presentarán las precampanadas de Neox, con especial de 'El club de Flo'",
+        "cadena": "Neox",
+        "detalle": "Despedirán el año un día antes, tras la emisión del programa de monólogos de Florentino Fernández.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/eduardo-navarrete-pilar-vidal-presentaran-las-precampanadas-neox-que-contara-tambien-con-un-especial-club-flo_7074252_0.html"
+      },
+      {
+        "titular": "Silvia Abril, en la presentación de la temporada navideña de RTVE: \"A la segunda va la vencida\"",
+        "cadena": "La 1",
+        "detalle": "RTVE presenta su programación navideña, con Silvia Abril repitiendo en un formato de la temporada.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/silvia-abril-presentacion-temporada-navidena-rtve-nos-vamos-gozar-segunda-va-vencida_7074371_0.html"
+      },
+      {
+        "titular": "Sonia Monroy, representante española de los 'Beast Games 3', el concurso de MrBeast en el Coliseo de Roma",
+        "cadena": "Prime Video",
+        "detalle": "Reality de Prime Video con representantes de casi 200 países y cinco millones de dólares en juego; competencia de plataformas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/sonia-monroy-representante-espanola-los-beast-games-3-concurso-youtuber-mrbeast-que-se-hara-coliseo-roma_7074700_0.html"
+      }
+    ],
+    "deportes": [
+      {
+        "titular": "El Zaragoza - Barcelona de la Copa del Rey supera los 2 millones en La 1",
+        "cadena": "La 1",
+        "detalle": "Retransmisión de Copa del Rey con 2.139.000 espectadores y 16,6% de cuota; lo más visto del martes 15.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-martes-15-diciembre-copa-del-rey-la-1-138993/"
+      },
+      {
+        "titular": "La nueva economía de los derechos deportivos",
+        "cadena": "Varias",
+        "detalle": "Las plataformas de streaming elevan la cotización de los derechos deportivos; varias fuentes apuntan a que Netflix ha adquirido derechos.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/la-nueva-economia-de-los-derechos-deportivos/"
+      }
+    ],
+    "especiales": [
+      {
+        "titular": "María Casado y Fernando García Mena presentarán las Campanadas de Canal Sur desde Ceuta",
+        "cadena": "Canal Sur",
+        "detalle": "Campanadas autonómicas retransmitidas desde Ceuta, con colaboración de la ciudad autónoma.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/maria-casado-fernando-garcia-mena-presentaran-las-campanadas-canal-sur-desde-ceuta_7074485_0.html"
+      },
+      {
+        "titular": "Kira Miró y Toni Acosta llevarán las Campanadas canarias a toda España en RTVE",
+        "cadena": "La 1",
+        "detalle": "Despedirán el año desde la plaza de Santa Ana de Las Palmas de Gran Canaria.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/kira-miro-toni-acosta-llevaran-las-campanadas-canarias-toda-espana-rtve_7074342_0.html"
+      },
+      {
+        "titular": "Nominaciones a los Goya 2027: 'La bola negra' iguala el récord de 'El buen patrón' con 20 candidaturas",
+        "cadena": "La 1",
+        "detalle": "Los Goya son un evento clave de la parrilla televisiva; 'La bola negra' empata el récord de nominaciones.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.ecartelera.com/noticias/nominaciones-premios-goya-2027-84158/"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Pablo Alborán advierte en 'El Hormiguero' sobre los peligros de la inteligencia artificial",
+        "cadena": "Antena 3",
+        "detalle": "El cantante presentó su disco 'Sinfónico' en el programa de Pablo Motos.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/pablo-alboran-advierte-hormiguero-sobre-los-peligros-inteligencia-artificial-me-preocupa-que-nos-quite-creatividad_7074529_0.html"
+      },
+      {
+        "titular": "Eduard Fernández en 'La Revuelta' presenta 'Matar a un oso'",
+        "cadena": "La 1",
+        "detalle": "El actor visitó el programa de David Broncano para presentar su serie.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/insolita-respuesta-eduard-fernandez-revuelta-pregunta-sexo-algun-polvo-eche-2003-creo-que-fue_7074530_0.html"
+      },
+      {
+        "titular": "Joaquín Torres, superviviente del accidente de Urda, en 'La Mesa'",
+        "cadena": "Antena 3",
+        "detalle": "Testimonio del superviviente del choque con 69 víctimas mortales ante la vuelta del AVE Madrid-Andalucía.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/joaquin-torres-superviviente-accidente-urda-ante-vuelta-ave-madrid-andalucia-vuelvo-ese-cuarto-oscuro_7074550_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "La Séptima gana su primera batalla judicial, pero el Supremo aún puede obligarla a dejar de emitir en la TDT",
+        "cadena": "La Séptima",
+        "detalle": "El Supremo podría revertir la concesión de licencia, en un proceso que puede alargarse años.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/septima-gana-su-primera-batalla-judicial-pero-supremo-aun-puede-obligarla-dejar-emitir-tdt_7074106_0.html"
+      },
+      {
+        "titular": "La vieja táctica del éxito de Telecinco que se ha quedado obsoleta",
+        "cadena": "Telecinco",
+        "detalle": "Análisis de los cambios en la retroalimentación que era clave en la estrategia de la cadena.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/vieja-tactica-exito-telecinco-que-se-ha-quedado-obsoleta-no-copien_7073459_3.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'Hitster' cae en su segunda entrega y se ve superado por 'La Mesa' en Antena 3",
+        "cadena": "Antena 3",
+        "detalle": "Caída de audiencia del programa en su segunda emisión, superado por 'La Mesa'.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-16-diciembre-hitster-la-mesa-139002/"
+      },
+      {
+        "titular": "Audiencias 16 de diciembre 2026: Antena 3 Noticias 1 lo más visto",
+        "cadena": "Antena 3",
+        "detalle": "1.964.000 espectadores y 22,4% de cuota; Antena 3 cadena líder del día con 13,3%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-16-de-diciembre-2026/"
+      },
+      {
+        "titular": "Audiencias 15 de diciembre 2026: Copa del Rey en La 1 lo más visto",
+        "cadena": "La 1",
+        "detalle": "2.139.000 espectadores y 16,6%; Antena 3 cadena más vista del día con 13,5%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-15-de-diciembre-2026/"
+      }
+    ]
+  }
+}
