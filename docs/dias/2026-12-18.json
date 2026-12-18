@@ -1,0 +1,117 @@
+{
+  "fecha": "2026-12-18",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "Mediaset prepara una Nochevieja con homenaje a las víctimas del accidente de Urda; 'La Revuelta' fija su parón navideño y vuelve en torno al 10 de enero; 'El perro andaluz' lidera con un 15,2% y 'Hitster' cae en su segunda entrega.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "Primeras imágenes de 'Forum', el programa de juicios",
+        "cadena": "",
+        "detalle": "El formato adelanta conflictos y jueces de sus casos; es un nuevo programa en preparación. La fuente no indica la cadena ni la fecha de estreno.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/primeras-imagenes-forum-programa-juicios-vida-nos-pone-prueba-conflictos-que-no-elegimos_7074947_0.html"
+      },
+      {
+        "titular": "El Benidorm Fest 2027 publica las canciones de sus 18 artistas",
+        "cadena": "La 1",
+        "detalle": "La sexta edición se celebra los días 26, 28 y 30 de enero en Benidorm. Aitana y Estopa mandan mensajes a dos participantes. La cadena no figura en los titulares; se asume La 1 por ser el festival de TVE.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/merche-vicco-ladilla-rusa-benidorm-fest-2027-publica-las-canciones-sus-18-artistas_7074871_0.html"
+      }
+    ],
+    "deportes": [
+      {
+        "titular": "La nueva economía de los derechos deportivos",
+        "cadena": "Varias",
+        "detalle": "Varias fuentes aseguran que Netflix ha adquirido derechos deportivos. La entrada del streaming encarece los derechos y amenaza la accesibilidad de las grandes competiciones. El texto está truncado y no concreta qué derechos son.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/la-nueva-economia-de-los-derechos-deportivos/"
+      }
+    ],
+    "especiales": [
+      {
+        "titular": "Mediaset rendirá homenaje a las víctimas del accidente de Urda en su especial de Nochevieja de la mano de Nacho Cano",
+        "cadena": "Telecinco / Cuatro",
+        "detalle": "Nacho Cano interpretará 'Un año más' al piano con 66 voces infantiles y juveniles minutos antes de las Campanadas de Telecinco y Cuatro.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/mediaset-rendira-homenaje-las-victimas-accidente-urda-su-especial-nochevieja-mano-nacho-cano_7075224_0.html"
+      },
+      {
+        "titular": "'La tarde se mueve' emite una entrevista póstuma de José Manuel Saborido",
+        "cadena": "Telecinco",
+        "detalle": "El programa rescata una conversación con Álex Álvarez tras el fallecimiento del cuñado de Joaquín, en la que se arrepiente de su disputa con Susana y Joaquín.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/tarde-se-mueve-emite-una-entrevista-postuma-jose-manuel-saborido-que-se-arrepiente-su-disputa-con-susana-joaquin_7075008_0.html"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Josep Santacana, exmarido de Arantxa Sánchez Vicario, se sentará en '¡De Viernes!'",
+        "cadena": "Telecinco",
+        "detalle": "Adelanto en 'La tarde se mueve' de su entrevista: relata sus desencuentros con los padres de la extenista. Se asume Telecinco por ser el canal de ambos programas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/josep-santacana-exmarido-arantxa-sanchez-vicario-se-sentara-viernes-mi-objetivo-es-que-se-conozca-verdad_7074923_0.html"
+      },
+      {
+        "titular": "Luis Fonsi visita 'El Hormiguero' para presentar su gira 'Mar Infinito World Tour'",
+        "cadena": "Antena 3",
+        "detalle": "Entrevista a un artista de primer nivel en el programa de Pablo Motos.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/reflexion-luis-fonsi-hormiguero-sobre-paternidad-mejor-regalo-es-ver-tus-hijos-crecer-pero-tambien-mas-duro_7075063_0.html"
+      },
+      {
+        "titular": "David Muñoz visita 'La Revuelta' junto a su hermano José",
+        "cadena": "La 1",
+        "detalle": "Invitado de peso en el programa de Broncano, de cara a su parón navideño.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/david-munoz-cuenta-revuelta-sus-planes-con-sus-companeros-universidad-fuimos-mcdonald-s-bolera_7075062_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "Broncano aclara el calendario navideño de 'La Revuelta'",
+        "cadena": "La 1",
+        "detalle": "El programa se despide el 23 de diciembre y vuelve hacia el 10 de enero. Broncano bromea sobre los rumores de su continuidad en TVE: \"Nos lo van a decir los Reyes\".",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/broncano-aclara-calendario-navideno-revuelta-bromea-sobre-su-futuro-nos-van-decir-los-reyes_7075189_0.html"
+      },
+      {
+        "titular": "El espacio de Antonio Naranjo en Telemadrid cambia de manos, de la productora de 'Mañaneros' a la del 'Grand Prix'",
+        "cadena": "Telemadrid",
+        "detalle": "La cadena autonómica prepara para enero un cambio de productoras.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/espacio-antonio-naranjo-telemadrid-cambia-manos-productora-mananeros-grand-prix_7075230_0.html"
+      },
+      {
+        "titular": "La nueva edición de 'La isla de los famosos' costó 10 millones de euros y de momento nadie quiere emitirla",
+        "cadena": "Varias",
+        "detalle": "La edición ya producida sigue sin cadena que la programe.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/nueva-edicion-isla-los-famosos-costo-10-millones-euros-momento-nadie-quiere-emitirla_7075195_0.html"
+      },
+      {
+        "titular": "Blanca Romero lleva la Navidad a 'GH VIP'",
+        "cadena": "Telecinco",
+        "detalle": "El reality intenta estirar el éxito de la modelo en 'De viernes', con una incorporación de impacto mediático.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/blanca-romero-lleva-navidad-gh-vip-con-su-particular-irreverencia-ya-estoy-aqui-brujas_7075171_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'El perro andaluz' sube a un 15,2% y lidera frente a 'Horizonte', que supera a 'GH VIP 9'",
+        "cadena": "",
+        "detalle": "Audiencias del jueves 17 de diciembre: 'El perro andaluz' lidera con un 15,2% y 'Horizonte' supera a 'GH VIP 9'. Antena 3 fue la cadena más vista del día (12,8%), con 'Antena 3 Noticias 1' a 2.199.000 espectadores y el 24% de cuota.",
+        "fuente": "Fórmula TV / Barlovento Comunicación",
+        "url": "https://www.formulatv.com/noticias/audiencias-jueves-17-diciembre-perro-andaluz-ghvip-139013/"
+      },
+      {
+        "titular": "'Hitster' cae en su segunda entrega y se ve superado por 'La Mesa' en Antena 3",
+        "cadena": "Antena 3",
+        "detalle": "Caída de audiencia de 'Hitster' el miércoles 16 de diciembre, con 'La Mesa' por delante en Antena 3. Ese día Antena 3 fue la cadena más vista con un 13,3%.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-16-diciembre-hitster-la-mesa-139002/"
+      }
+    ]
+  }
+}
