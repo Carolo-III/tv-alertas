@@ -1,0 +1,87 @@
+{
+  "fecha": "2026-12-19",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "La final de 'La Voz' lidera el viernes con un 14,2% frente al 12,9% de '¡De viernes!', mientras Mediaset prepara un homenaje a las víctimas de Urda en las Campanadas y RTVE avanza 'Me resbala' para 2027.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "RTVE muestra el primer avance de 'Me resbala', con Yolanda Ramos al frente y la vuelta de Arturo Valls como concursante",
+        "cadena": "La 1",
+        "detalle": "El programa de improvisación llegará a principios de 2027 y mantendrá el mítico escenario inclinado.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/rtve-muestra-primer-avance-me-resbala-con-yolanda-ramos-frente-vuelta-arturo-valls-como-concursante_7075362_0.html"
+      },
+      {
+        "titular": "El espacio de Antonio Naranjo en Telemadrid cambia de manos, de la productora de 'Mañaneros' a la del 'Grand Prix'",
+        "cadena": "Telemadrid",
+        "detalle": "La cadena autonómica prepara para enero un cambio de productoras.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/espacio-antonio-naranjo-telemadrid-cambia-manos-productora-mananeros-grand-prix_7075230_0.html"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Mediaset rendirá homenaje a las víctimas del accidente de Urda en su especial de Nochevieja de la mano de Nacho Cano",
+        "cadena": "Telecinco / Cuatro",
+        "detalle": "Nacho Cano interpretará al piano 'Un año más' con 66 voces infantiles y juveniles minutos antes de las Campanadas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/mediaset-rendira-homenaje-las-victimas-accidente-urda-su-especial-nochevieja-mano-nacho-cano_7075224_0.html"
+      },
+      {
+        "titular": "La final de 'La Voz' lidera con un 14,2% frente al 12,9% de '¡De viernes!'",
+        "cadena": "Antena 3",
+        "detalle": "Final del talent show en la noche del viernes 18 de diciembre, líder de audiencia frente a Telecinco.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-viernes-18-diciembre-final-la-voz-2026-139019/"
+      },
+      {
+        "titular": "Gonzo se despide este domingo 20 de diciembre de 'Salvados' descubriendo los secretos de 'Pasapalabra'",
+        "cadena": "laSexta",
+        "detalle": "Última entrega antes de incorporarse en enero a 'El Intermedio'; dedicada a los secretos del concurso de Antena 3.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gonzo-se-despide-este-domingo-20-diciembre-salvados-descubrendo-los-secretos-pasapalabra_7075491_0.html"
+      }
+    ],
+    "entrevistas": [],
+    "parrilla": [
+      {
+        "titular": "Cristina Lasvignes sustituye a Jorge Javier Vázquez en 'El diario de Jorge'",
+        "cadena": "Telecinco",
+        "detalle": "Lasvignes toma las riendas del magacín antes de las vacaciones navideñas del presentador.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/cristina-lasvignes-sustituye-jorge-javier-vazquez-diario-jorge-me-ha-pedido_7075504_0.html"
+      },
+      {
+        "titular": "Broncano aclara el calendario navideño de 'La Revuelta'",
+        "cadena": "La 1",
+        "detalle": "El programa se despide el 23 de diciembre y vuelve hacia el 10 de enero; bromea sobre los rumores de su continuidad en TVE.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/broncano-aclara-calendario-navideno-revuelta-bromea-sobre-su-futuro-nos-van-decir-los-reyes_7075189_0.html"
+      },
+      {
+        "titular": "La nueva edición de 'La isla de los famosos' costó 10 millones de euros y de momento nadie quiere emitirla",
+        "cadena": "Varias",
+        "detalle": "Producción de alto coste sin cadena que la emita por ahora.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/nueva-edicion-isla-los-famosos-costo-10-millones-euros-momento-nadie-quiere-emitirla_7075195_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'El perro andaluz' sube a un 15,2% y lidera frente a 'Horizonte' que supera a 'GH VIP 9'",
+        "cadena": "La 1",
+        "detalle": "Liderazgo del jueves 17 de diciembre con un 15,2%.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-jueves-17-diciembre-perro-andaluz-ghvip-139013/"
+      },
+      {
+        "titular": "Audiencias 18 de diciembre 2026: Antena 3 Noticias 1 lo más visto con 1.981.000 espectadores y 22,2%",
+        "cadena": "Antena 3",
+        "detalle": "Antena 3 es la cadena más vista del día con un 13,4% de cuota de pantalla.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-18-de-diciembre-2026/"
+      }
+    ]
+  }
+}
