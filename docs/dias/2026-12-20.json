@@ -1,0 +1,58 @@
+{
+  "fecha": "2026-12-20",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "La final de 'La Voz 2026' en Antena 3 (gana Carlos Martínez) lidera el viernes con un 14,2% frente al 12,9% de '¡De viernes!' de Telecinco, que apostó por entrevistas a Terelu Campos y Josep Santacana.",
+  "alertas": {
+    "estrenos": [],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "La final de 'La Voz' lidera con un 14,2% frente al 12,9% de '¡De viernes!'",
+        "cadena": "Antena 3",
+        "detalle": "La final de 'La Voz 2026' del viernes 18 ganó la noche en audiencia frente a Telecinco. Carlos Martínez, del equipo de Mika, ganó con 'Somebody to Love'.",
+        "fuente": "Fórmula TV / 20minutos TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-viernes-18-diciembre-final-la-voz-2026-139019/"
+      },
+      {
+        "titular": "Carlos Martínez gana 'La Voz 2026' y consigue la victoria para Mika",
+        "cadena": "Antena 3",
+        "detalle": "El concursante fue el más votado en la final gracias a su versión de 'Somebody to Love', de Queen.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/carlos-martinez-gana-voz-2026-consigue-victoria-para-mika_7075776_0.html"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Terelu Campos se rompe al hablar de la situación con Carmen Borrego: \"Eso me ha resultado demoledor\"",
+        "cadena": "Telecinco",
+        "detalle": "Entrevista en exclusiva con Diego Reinares en '¡De viernes!'. Carmen Borrego reaccionó después con críticas a su hermana.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/terelu-campos-se-rompe-hablar-situacion-con-carmen-borrego-eso-me-ha-resultado-demoledor_7075714_0.html"
+      },
+      {
+        "titular": "Carmen Borrego reacciona a la entrevista de Terelu Campos en '¡De viernes!': \"Mi hermana tiene cero autocrítica\"",
+        "cadena": "Telecinco",
+        "detalle": "La entrevista a Terelu Campos tuvo continuidad en el propio programa y alimenta el conflicto familiar como contenido central.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/carmen-borrego-reacciona-entrevista-terelu-campos-viernes-mi-hermana-tiene-cero-autocritica_7075745_0.html"
+      },
+      {
+        "titular": "Ángela Portero desmonta el testimonio de Josep Santacana en '¡De viernes!'",
+        "cadena": "Telecinco",
+        "detalle": "El exmarido de Arantxa Sánchez Vicario ofreció un relato muy duro sobre su matrimonio. Fue otro de los platos fuertes de la noche, que logró un 12,9%.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/angela-portero-desmonta-testimonio-josep-santacana-viernes-creo-que-este-senor-ha-contado-muchisimas-mentiras_7075731_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "'Juego de pelotas' y 'Cualquiera menos tú' se reparten la noche del sábado",
+        "cadena": "Varias",
+        "detalle": "La noche del sábado 19 de diciembre estuvo muy repartida entre ambos contenidos, sin un claro dominador.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-sabado-19-diciembre-cualquiera-menos-tu-139025/"
+      }
+    ],
+    "records": []
+  }
+}
