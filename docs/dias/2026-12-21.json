@@ -1,0 +1,102 @@
+{
+  "fecha": "2026-12-21",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "Semana navideña con muchos movimientos en parrilla: regreso de 'Hasta el fin del mundo' a La 1, 'Saber y Ganar' con nuevos presentadores sin Jordi Hurtado, vuelta de Jordi Évole a laSexta, adelanto de la gala de GH VIP por Nochebuena y la polémica de las Campanadas con Pedroche.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'Hasta el fin del mundo' prepara su regreso a La 1 con siete nuevas parejas y 10.000 kilómetros de la Ruta de la Seda al Pacífico",
+        "cadena": "La 1",
+        "detalle": "Nueva temporada del formato de aventuras con siete parejas y un recorrido desde la Ruta de la Seda hasta el Pacífico.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/hasta-fin-mundo-prepara-su-regreso-1-con-siete-nuevas-parejas-10-000-kilometros-ruta-seda-pacifico_7076326_0.html"
+      },
+      {
+        "titular": "Jordi Évole prepara su regreso a La Sexta con una sátira navideña sobre la confrontación política",
+        "cadena": "laSexta",
+        "detalle": "Évole vuelve a laSexta con un especial satírico navideño sobre la nueva realidad política.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/jordi-evole-prepara-su-regreso-sexta-con-una-satira-navidena-sobre-confrontacion-politica-progre-palmero-manipulador_7076229_0.html"
+      },
+      {
+        "titular": "'Saber y Ganar' cambia de presentadores y concursantes esta Navidad: Rodrigo Vázquez y Núria Ramírez sustituyen a Jordi Hurtado",
+        "cadena": "La 2",
+        "detalle": "Edición navideña con nuevos presentadores y concursantes en lugar de Jordi Hurtado.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/saber-ganar-cambia-presentadores-concursantes-esta-navidad-rodrigo-vazquez-nuria-ramirez-sustituyen-jordi-hurtado_7076283_0.html"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "La pulla de Cristina Pedroche a sus rivales de las Campanadas",
+        "cadena": "Antena 3",
+        "detalle": "Pedroche adelanta pistas de su vestido de Nochevieja, basado en un 'concepto fuerte', y lanza una pulla a las demás presentadoras de las Campanadas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/pulla-cristina-pedroche-sus-rivales-las-campanadas-me-critican-pero-todas-se-tapan-con-capa-no-se-quitan-hasta_7075885_0.html"
+      },
+      {
+        "titular": "Estos son los nominados de 'GH VIP 9' que se juegan la salida esta semana: Nochebuena adelanta el adiós",
+        "cadena": "Telecinco",
+        "detalle": "Karmele Marchante y Arturo Requejo, nominados; la expulsión se adelanta al martes por Nochebuena.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/estos-son-los-nominados-gh-vip-9-que-se-juegan-salida-esta-semana-nochebuena-adelanta-adios_7075961_0.html"
+      },
+      {
+        "titular": "Jordi Évole prepara su regreso a La Sexta con una sátira navideña sobre la confrontación política",
+        "cadena": "laSexta",
+        "detalle": "Especial navideño satírico de actualidad política.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/jordi-evole-prepara-su-regreso-sexta-con-una-satira-navidena-sobre-confrontacion-politica-progre-palmero-manipulador_7076229_0.html"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Rosa Rodríguez recuerda en 'Salvados' su vida tras 'Pasapalabra'",
+        "cadena": "laSexta",
+        "detalle": "La ganadora del bote histórico de 'Pasapalabra' habla con Gonzo de su desorientación tras el concurso.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/anos-estudio-un-bote-historico-pero-ningun-plan-tras-pasapalabra-emocionalmente-estaba-muy-aturdida_7075959_0.html"
+      },
+      {
+        "titular": "El Gran Wyoming: 'Estoy muy orgulloso de mis enemigos, son los mismos que hace 30 años'",
+        "cadena": "laSexta",
+        "detalle": "Entrevista al presentador de 'El Intermedio' con motivo de sus 30 años de trayectoria.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gran-wyoming-estoy-muy-orgulloso-mis-enemigos-son-los-mismos-que-hace-30-anos_7075391_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "Estos son los nominados de 'GH VIP 9': Nochebuena adelanta el adiós",
+        "cadena": "Telecinco",
+        "detalle": "La gala de expulsión se adelanta al martes por la Nochebuena.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/estos-son-los-nominados-gh-vip-9-que-se-juegan-salida-esta-semana-nochebuena-adelanta-adios_7075961_0.html"
+      },
+      {
+        "titular": "'Saber y Ganar' cambia de presentadores esta Navidad",
+        "cadena": "La 2",
+        "detalle": "Cambio puntual de presentación en el concurso: sin Jordi Hurtado en las ediciones navideñas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/saber-ganar-cambia-presentadores-concursantes-esta-navidad-rodrigo-vazquez-nuria-ramirez-sustituyen-jordi-hurtado_7076283_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'Jumanji' lidera el domingo por encima del millón y 'GH VIP' mejora ligeramente",
+        "cadena": "Varias",
+        "detalle": "El domingo 20 de diciembre lo lidera una película de 'Jumanji' por encima del millón de espectadores; 'GH VIP' mejora levemente.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-domingo-20-diciembre-jumanji-gh-vip-139029/"
+      },
+      {
+        "titular": "Audiencias 20 de diciembre 2026: Antena 3 Noticias 1 Fin de Semana lo más visto con 1.835.000 espectadores y 20,1 %",
+        "cadena": "Antena 3",
+        "detalle": "Las cadenas temáticas de pago, líderes del día con un 17,6 % de cuota.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-20-de-diciembre-2026/"
+      }
+    ]
+  }
+}
