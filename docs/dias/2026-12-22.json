@@ -1,0 +1,137 @@
+{
+  "fecha": "2026-12-22",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "'En tierra lejana' lidera el lunes mientras 'El escondite' cae a mínimo en su final; la Navidad trae el regreso de 'Hasta el fin del mundo' en La 1, un 'Saber y Ganar' sin Jordi Hurtado y la vuelta de Évole a laSexta.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'Hasta el fin del mundo' prepara su regreso a La 1 con siete nuevas parejas y 10.000 kilómetros de la Ruta de la Seda al Pacífico",
+        "cadena": "La 1",
+        "detalle": "Nueva temporada del programa de aventuras con siete parejas nuevas y un recorrido de 10.000 km.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/hasta-fin-mundo-prepara-su-regreso-1-con-siete-nuevas-parejas-10-000-kilometros-ruta-seda-pacifico_7076326_0.html"
+      },
+      {
+        "titular": "Jordi Évole prepara su regreso a La Sexta con una sátira navideña sobre la confrontación política",
+        "cadena": "laSexta",
+        "detalle": "Évole vuelve a laSexta con una sátira navideña sobre la polarización política.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/jordi-evole-prepara-su-regreso-sexta-con-una-satira-navidena-sobre-confrontacion-politica-progre-palmero-manipulador_7076229_0.html"
+      },
+      {
+        "titular": "Volver a Hogwarts… y a los rituales televisivos",
+        "cadena": "Varias",
+        "detalle": "El estreno de la serie de Harry Potter en HBO Max busca recuperar el consumo televisivo colectivo y el relevo generacional (competencia streaming).",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/cartastreamingeneira/volver-a-hogwarts-y-a-los-rituales-televisivos/"
+      },
+      {
+        "titular": "Rafa Nadal será colaborador en un \"programa de absoluto éxito\", según Alberto Guzmán",
+        "cadena": "",
+        "detalle": "Fichaje televisivo de Nadal como colaborador, aún sin cadena ni programa confirmados.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/rafa-nadal-sera-colaborador-un-programa-absoluto-exito-segun-alberto-guzman_7076388_0.html"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Inés Hernand se hace con los 35.000 euros del premio de 'El Escondite' y lo dona a los refugiados de Palestina",
+        "cadena": "La 1",
+        "detalle": "Final del concurso 'El Escondite' con ganadora y premio donado a refugiados palestinos.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/ines-hernand-se-hace-con-los-35-000-euros-dee-premio-escondite-dona-los-refugiados-palestina_7076747_0.html"
+      },
+      {
+        "titular": "Cristina Pedroche confiesa su enfado con Josie por el vestido de las Campanadas",
+        "cadena": "Antena 3",
+        "detalle": "Previa de las Campanadas de Nochevieja con pistas sobre el estilismo de Pedroche.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/cristina-pedroche-confiesa-su-enfado-con-josie-por-vestido-las-campanadas-este-ano-me-ha-escondido-mas-proceso_7076395_0.html"
+      },
+      {
+        "titular": "La reportera Gemma Camacho, de 'El programa de AR', descubre en directo que ha ganado la lotería",
+        "cadena": "Telecinco",
+        "detalle": "Momento en directo vinculado al sorteo de Navidad en el programa de Ana Rosa.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/reportera-gemma-camacho-programa-ar-descubre-directo-que-ha-ganado-loteria-es-por-abrigo-rojo_7076723_0.html"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Emiliano García-Page desvela en 'El Hormiguero' su afición por los cruceros",
+        "cadena": "Antena 3",
+        "detalle": "El presidente de Castilla-La Mancha visita el programa de Pablo Motos para presentar su libro 'Luces de emergencia'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/emiliano-garcia-page-desvela-hormiguero-su-aficion-por-los-cruceros-es-pisar-barco-empezar-dormir-bien_7076430_0.html"
+      },
+      {
+        "titular": "Rosa Rodríguez recuerda su vida tras 'Pasapalabra' ante Gonzo en 'Salvados'",
+        "cadena": "laSexta",
+        "detalle": "La ganadora del bote histórico de Pasapalabra cuenta su experiencia en 'Salvados'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/anos-estudio-un-bote-historico-pero-ningun-plan-tras-pasapalabra-emocionalmente-estaba-muy-aturdida_7075959_0.html"
+      },
+      {
+        "titular": "El Gran Wyoming: \"Estoy muy orgulloso de mis enemigos, son los mismos que hace 30 años\"",
+        "cadena": "laSexta",
+        "detalle": "Entrevista al presentador de 'El Intermedio'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gran-wyoming-estoy-muy-orgulloso-mis-enemigos-son-los-mismos-que-hace-30-anos_7075391_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "'Saber y Ganar' cambia de presentadores y concursantes esta Navidad: Rodrigo Vázquez y Núria Ramírez sustituyen a Jordi Hurtado",
+        "cadena": "La 1",
+        "detalle": "Edición navideña especial con nuevos presentadores en lugar de Jordi Hurtado.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/saber-ganar-cambia-presentadores-concursantes-esta-navidad-rodrigo-vazquez-nuria-ramirez-sustituyen-jordi-hurtado_7076283_0.html"
+      },
+      {
+        "titular": "Los Gemelos anuncian el cierre de su 'reality' tras seis días emitiendo",
+        "cadena": "",
+        "detalle": "Cierre prematuro del reality (en plataforma online) por falta de rentabilidad y exceso de odio.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/los-gemelos-anuncian-cierre-su-reality-tras-seis-dias-emitiendo-pesa-mas-odio-que-apoyo-sigue-sin-dar-dinero_7076157_0.html"
+      },
+      {
+        "titular": "Carlos Lozano se rinde ante una concursante de 'GH VIP' y quiere que gane",
+        "cadena": "Telecinco",
+        "detalle": "Seguimiento de 'GH VIP' con comentarios del presentador sobre una concursante.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/carlos-lozano-se-rinde-ante-una-concursante-gh-vip-quiere-que-gane-veo-una-mujer-con-personalidad_7075958_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "'En tierra lejana' lidera frente a 'El escondite' que cae a mínimo en su final",
+        "cadena": "Antena 3 / La 1",
+        "detalle": "'En tierra lejana' lidera el lunes 21; 'El escondite' marca mínimo en su final.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-lunes-21-diciembre-tierra-lejana-139040/"
+      },
+      {
+        "titular": "Audiencias 21 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "'Antena 3 Noticias 1' lo más visto con 2.193.000 espectadores y 23,4%; Antena 3 cadena líder con 13,5%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-21-de-diciembre-2026/"
+      },
+      {
+        "titular": "'Jumanji' lidera el domingo por encima del millón y 'GH VIP' mejora ligeramente",
+        "cadena": "Varias",
+        "detalle": "Domingo 20 liderado por 'Jumanji' (+1 millón); 'GH VIP' mejora ligeramente.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-domingo-20-diciembre-jumanji-gh-vip-139029/"
+      },
+      {
+        "titular": "Audiencias 20 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "Las temáticas de pago son lo más visto del día con 17,6%; 'Antena 3 Noticias 1 Fin de Semana' lidera con 1.835.000 y 20,1%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-20-de-diciembre-2026/"
+      }
+    ]
+  }
+}
