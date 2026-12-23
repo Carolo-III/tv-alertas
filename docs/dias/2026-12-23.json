@@ -1,0 +1,123 @@
+{
+  "fecha": "2026-12-23",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "RTVE renuncia a Eurovisión 2027 y la Lotería de Navidad arrasa en La 1 con un 40,8%, mientras 'El Escondite' cae a mínimo en su final y se anuncia el Mensaje Navideño del Rey para el 24D.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "GH VIP: dos viejas conocidas y un misterio, los nuevos huéspedes que alborotarán la casa de Tres Cantos",
+        "cadena": "Telecinco",
+        "detalle": "Maica Benedicto y Claudia Chacón entran como nuevas concursantes en GH VIP, y se mantiene en secreto la identidad de una tercera.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gh-vip-dos-viejas-conocidas-un-misterio-los-nuevos-huespedes-que-alborotaran-casa-tres-cantos_7076948_0.html"
+      },
+      {
+        "titular": "Volver a Hogwarts… y a los rituales televisivos",
+        "cadena": "Varias",
+        "detalle": "El estreno de la serie de Harry Potter en HBO Max busca recuperar el consumo televisivo colectivo; es competencia de las plataformas.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/cartastreamingeneira/volver-a-hogwarts-y-a-los-rituales-televisivos/"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "La Lotería de Navidad barre en La 1 con un 40,8%",
+        "cadena": "La 1",
+        "detalle": "El Sorteo de Navidad de TVE domina la jornada del 22 de diciembre y convierte a La 1 en la cadena más vista del día (16,7%).",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-martes-22-diciembre-loteria-navidad-139046/"
+      },
+      {
+        "titular": "AUDIENCIA TV: MENSAJE NAVIDEÑO SM EL REY",
+        "cadena": "Varias",
+        "detalle": "Barlovento anuncia el análisis de audiencia del Mensaje Navideño del Rey del 24 de diciembre; la próxima publicación será el 26.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-anuales/audiencia-tv-mensaje-navideno-sm-el-rey/"
+      },
+      {
+        "titular": "La Lotería de Navidad y cuando la tele te pone la cabeza como un bombo",
+        "cadena": "La 1",
+        "detalle": "Cobertura del Sorteo de Navidad en TVE, con un error corregido en directo.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/loteria-nacional-cuando-tele-te-pone-cabeza-como-un-bombo_7076558_3.html"
+      },
+      {
+        "titular": "Samantha Vallejo-Nágera, Colate y Roscón celebrarán la Navidad en '¡De Viernes!'",
+        "cadena": "Telecinco",
+        "detalle": "El programa prepara un especial navideño con invitados.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/samantha-vallejo-nagera-colate-roscon-los-ultimos-invitados-viernes-antes-que-se-acabe-ano_7076894_0.html"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Karla Sofía Gascón habla de nuevo sobre su tensa entrevista en 'La Revuelta'",
+        "cadena": "La 1",
+        "detalle": "La actriz reconoce que se sintió incómoda en la entrevista de La Revuelta, pero elogia a Broncano.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/karla-sofia-gascon-habla-nuevo-sobre-su-tensa-entrevista-revuelta-veces-no-mido-me-paso-graciosa_7076871_0.html"
+      },
+      {
+        "titular": "El alegato de Juan del Val por la sanidad pública tras la experiencia con su padre en un hospital",
+        "cadena": "Antena 3",
+        "detalle": "El escritor denuncia en El Hormiguero la falta de medios en el Gregorio Marañón.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/alegato-juan-val-por-sanidad-publica-tras-experiencia-con-su-padre-un-hospital-tu-que-puedes-cuenta-que-ves_7077002_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "RTVE renuncia a participar en Eurovisión 2027 y España encadena dos años de ausencia",
+        "cadena": "La 1",
+        "detalle": "El Consejo de Administración de RTVE acuerda no participar en Eurovisión 2027 en protesta por la presencia de la televisión de Israel. Eurovisión responde que espera contar con España en el futuro.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/rtve-renuncia-participar-eurovision-2027-espana-encadena-dos-anos-ausencia_7077227_2.html"
+      },
+      {
+        "titular": "Jorge Javier Vázquez se despide de 'El diario de Jorge' por Navidad",
+        "cadena": "Telecinco",
+        "detalle": "El programa se detiene por vacaciones navideñas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/jorge-javier-vazquez-se-despide-diario-jorge-por-navidad-estoy-encantado_7076869_0.html"
+      },
+      {
+        "titular": "Nacho Abad ofrece a la Fiscalía el relato de un vecino que confesó en 'En boca de todos' haber atropellado a un hombre marroquí",
+        "cadena": "Cuatro",
+        "detalle": "El presentador pide disculpas por los comentarios racistas emitidos en una entrevista, lo que genera polémica en torno al programa.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/nacho-abad-ofrece-fiscalia-relato-un-vecino-que-confeso-boca-todos-haber-atropellado-un-hombre-marroqui_7076834_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "La Lotería de Navidad barre en La 1 con un 40,8%",
+        "cadena": "La 1",
+        "detalle": "La 1 alcanza un 40,8% de cuota con el Sorteo y es la cadena más vista del día con un 16,7%.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-martes-22-diciembre-loteria-navidad-139046/"
+      },
+      {
+        "titular": "'En tierra lejana' lidera frente a 'El escondite' que cae a mínimo en su final",
+        "cadena": "Antena 3",
+        "detalle": "'El escondite' cierra con un mínimo de audiencia en su final, mientras 'En tierra lejana' lidera el lunes 21. Antena 3 fue la cadena más vista ese día con un 13,5%.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-lunes-21-diciembre-tierra-lejana-139040/"
+      },
+      {
+        "titular": "Informe Anual 2026: Análisis del Ecosistema Audiovisual",
+        "cadena": "Varias",
+        "detalle": "La 1 es líder de audiencia anual tras quince años y Antena 3 lidera informativos por noveno año consecutivo.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-anuales/informe-anual-de-la-industria-televisiva-audiovisual/"
+      },
+      {
+        "titular": "Audiencias 22 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "Antena 3 Noticias 1 es lo más visto con 2.187.000 espectadores y un 23,4%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-22-de-diciembre-2026/"
+      }
+    ]
+  }
+}
