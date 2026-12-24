@@ -1,0 +1,94 @@
+{
+  "fecha": "2026-12-24",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "El Sorteo de Navidad arrasa en La 1 con un 40,8% y RTVE renuncia a Eurovisión 2027, mientras Antena 3 lidera el día 23 con su informativo y arranca la cuenta atrás de las Campanadas.",
+  "alertas": {
+    "estrenos": [],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "La Lotería de Navidad barre en La 1 con un 40,8%",
+        "cadena": "La 1",
+        "detalle": "La retransmisión especial del Sorteo de Navidad del 22 de diciembre domina la jornada y convierte a La 1 en la cadena más vista del día con un 16,7% de cuota.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-martes-22-diciembre-loteria-navidad-139046/"
+      },
+      {
+        "titular": "Pedroche da en 'El Hormiguero' nuevas pistas de su vestido para las Campanadas",
+        "cadena": "Antena 3",
+        "detalle": "Cuenta atrás para las Campanadas de Nochevieja de Antena 3. Pedroche asegura que necesita ayuda de al menos cuatro personas para vestirse y que este año no pasará frío.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/cristina-pedroche-da-hormiguero-nuevas-pistas-su-vestido-para-las-campanadas-nunca-nadie-ha-hecho-algo-asi_7077395_0.html"
+      },
+      {
+        "titular": "La Lotería de Navidad y cuando la tele te pone la cabeza como un bombo",
+        "cadena": "La 1",
+        "detalle": "Análisis de la retransmisión del Sorteo en TVE, con un error que la cadena corrigió en directo.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/loteria-nacional-cuando-tele-te-pone-cabeza-como-un-bombo_7076558_3.html"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "Javier Fesser sorprende a Broncano al revelar en 'La Revuelta' que conoció al hijo de Pablo Escobar",
+        "cadena": "La 1",
+        "detalle": "El director presenta en el programa 'Perfectos conocidos', que se estrena en cines el 1 de enero.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/javier-fesser-sorprende-broncano-revelar-revuelta-que-conocio-hijo-pablo-escobar-que-ambito_7077396_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "RTVE renuncia a participar en Eurovisión 2027 y España encadena dos años de ausencia",
+        "cadena": "La 1",
+        "detalle": "El Consejo de Administración de RTVE decidió el 23 de diciembre no acudir al festival en protesta por la presencia de la televisión de Israel. Eurovisión responde que espera contar con España en el futuro.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/rtve-renuncia-participar-eurovision-2027-espana-encadena-dos-anos-ausencia_7077227_2.html"
+      },
+      {
+        "titular": "Gonzo se cuela en la fiesta de Navidad de 'El Intermedio' y Wyoming le para los pies",
+        "cadena": "laSexta",
+        "detalle": "Sketch sobre el relevo al frente de 'El Intermedio', con Gonzo como sucesor de Wyoming.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gonzo-se-cuela-fiesta-navidad-intermedio-wyoming-le-para-los-pies-esa-silla-todavia-es-mia_7077600_0.html"
+      },
+      {
+        "titular": "'GH VIP': dos viejas conocidas y un misterio, los nuevos huéspedes de la casa de Tres Cantos",
+        "cadena": "Telecinco",
+        "detalle": "Maica Benedicto y Claudia Chacón entran como nuevas concursantes y la organización mantiene en secreto la identidad de una tercera.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gh-vip-dos-viejas-conocidas-un-misterio-los-nuevos-huespedes-que-alborotaran-casa-tres-cantos_7076948_0.html"
+      },
+      {
+        "titular": "'Hitster' y 'Como Dios manda', con Leo Harlem, se reparten la noche del miércoles",
+        "cadena": "Varias",
+        "detalle": "Los dos programas se reparten el liderazgo del prime time del 23 de diciembre.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-23-diciembre-hitster-exitos-139054/"
+      }
+    ],
+    "records": [
+      {
+        "titular": "La Lotería de Navidad alcanza un 40,8% en La 1",
+        "cadena": "La 1",
+        "detalle": "Cuota muy por encima de la media de la cadena, que gana el día 22 con un 16,7%.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-martes-22-diciembre-loteria-navidad-139046/"
+      },
+      {
+        "titular": "Audiencias 23 de diciembre 2026: Antena 3 Noticias 1 lo más visto y Antena 3 cadena líder",
+        "cadena": "Antena 3",
+        "detalle": "El informativo promedia 2.016.000 espectadores y un 23,6% de cuota, y la cadena cierra el día con un 13%. El día anterior, 'Antena 3 Noticias 1' obtuvo 2.187.000 espectadores y un 23,4%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-23-de-diciembre-2026/"
+      },
+      {
+        "titular": "Informe Anual 2026: La 1, líder de audiencia después de quince años",
+        "cadena": "La 1",
+        "detalle": "Barlovento destaca también que Antena 3 es líder de informativos por noveno año consecutivo y que la información y el deporte han sido los motores del año.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-anuales/informe-anual-de-la-industria-televisiva-audiovisual/"
+      }
+    ]
+  }
+}
