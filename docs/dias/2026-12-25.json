@@ -1,0 +1,93 @@
+{
+  "fecha": "2026-12-25",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "Antena 3 lidera el 23 de diciembre y la Lotería de Navidad arrasa en La 1 con un 40,8%. Destacan el Mensaje de Navidad de Felipe VI, la polémica interna en RTVE por la retirada de Eurovisión y las elecciones del 29N.",
+  "alertas": {
+    "estrenos": [],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Las narrativas televisivas del Mensaje de Navidad de Felipe VI: del dron entrando a Palacio a la reivindicación del abrazo",
+        "cadena": "Varias",
+        "detalle": "El discurso de Navidad del Rey, emitido en las principales cadenas, lleva dos años innovando visualmente.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/las-narrativas-televisivas-mensaje-navidad-felipe-vi-dron-entrando-palacio-reivindicacion-abrazo_7077664_3.html"
+      },
+      {
+        "titular": "Raphael: el hito de una vida que se podría contar a través de galas de Nochebuena",
+        "cadena": "La 1",
+        "detalle": "Raphael vuelve a actuar en la gala de Nochebuena de TVE, de la que es el artista con más actuaciones.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/raphael-hito-una-vida-que-se-podria-contar-traves-galas-nochebuena_7077666_3.html"
+      },
+      {
+        "titular": "Debate a Cuatro – Elecciones 29N",
+        "cadena": "Cuatro",
+        "detalle": "Debate electoral emitido en Cuatro con motivo de las elecciones del 29N; DOS30 lo analiza junto a otro cara a cara electoral.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/27/debate-a-cuatro-elecciones-29n/"
+      },
+      {
+        "titular": "Cara a Cara – Debate electoral",
+        "cadena": "Varias",
+        "detalle": "Análisis del cara a cara televisado de la campaña electoral.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/11/20/cara-a-cara-debate-electoral/"
+      },
+      {
+        "titular": "Muere Clint Eastwood, inigualable actor y director de Hollywood, a los 96 años",
+        "cadena": "Varias",
+        "detalle": "La muerte de una figura de primer nivel del cine puede motivar homenajes o cambios en la programación, como ciclos o películas en las cadenas generalistas.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.ecartelera.com/noticias/muere-clint-eastwood-84172/"
+      }
+    ],
+    "entrevistas": [],
+    "parrilla": [
+      {
+        "titular": "División en RTVE, Ana María Bordas, directora de Contenidos, contra la retirada de Eurovisión: \"La UER hizo lo que le pidieron\"",
+        "cadena": "La 1",
+        "detalle": "Discrepancias internas en RTVE sobre la decisión de retirarse de Eurovisión, con impacto en la estrategia de la cadena pública.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/division-rtve-ana-maria-bordas-directora-contenidos-contra-retirada-eurovision-uer-hizo-que-le-pidieron_7077689_0.html"
+      },
+      {
+        "titular": "Gonzo se cuela en la fiesta de Navidad de 'El Intermedio' y Wyoming le para los pies: \"Esa silla todavía es mía\"",
+        "cadena": "laSexta",
+        "detalle": "Sketch sobre el relevo al frente de 'El Intermedio', con Wyoming ya como sucesor de Gonzo.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gonzo-se-cuela-fiesta-navidad-intermedio-wyoming-le-para-los-pies-esa-silla-todavia-es-mia_7077600_0.html"
+      },
+      {
+        "titular": "María Patiño revela que existe \"rivalidad\" entre los colaboradores de 'El Sótano Queen' y que pronto tendrá nuevo trabajo",
+        "cadena": "",
+        "detalle": "Patiño anuncia un próximo proyecto profesional todavía sin detallar.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/maria-patino-revela-que-existe-rivalidad-entre-los-colaboradores-sotano-queen-que-pronto-tendra-nuevo-trabajo_7077700_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "La Lotería de Navidad barre en La 1 con un 40,8%",
+        "cadena": "La 1",
+        "detalle": "El Sorteo de Navidad del martes 22 alcanzó un 40,8% de cuota en La 1.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-martes-22-diciembre-loteria-navidad-139046/"
+      },
+      {
+        "titular": "Audiencias 23 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "Antena 3 Noticias 1 es lo más visto con 2.016.000 espectadores y un 23,6%. Antena 3 es la cadena líder del día con un 13%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-23-de-diciembre-2026/"
+      },
+      {
+        "titular": "'Hitster' y 'Como Dios manda', con Leo Harlem, se reparten la noche del miércoles",
+        "cadena": "Varias",
+        "detalle": "Reparto de la noche del miércoles 23 entre los dos programas de entretenimiento.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-23-diciembre-hitster-exitos-139054/"
+      }
+    ]
+  }
+}
