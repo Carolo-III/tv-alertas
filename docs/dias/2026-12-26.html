@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>TV Alertas — Sábado 26 de diciembre de 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0a0a0b;
+  --bg2: #111113;
+  --bg3: #1a1a1d;
+  --border: #2a2a2e;
+  --text: #e8e8ec;
+  --text-muted: #6b6b78;
+  --accent: #e8c547;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+  padding: 20px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  background: rgba(10,10,11,0.95);
+  backdrop-filter: blur(8px);
+  z-index: 100;
+}
+
+.site-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 24px;
+  letter-spacing: 2px;
+  color: var(--accent);
+}
+
+.site-subtitle {
+  font-size: 12px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+}
+.nav-link:hover { color: var(--accent); }
+
+main { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+
+.fecha-display {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px;
+  letter-spacing: 3px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.resumen-ejecutivo {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+  padding-left: 16px;
+  border-left: 3px solid var(--accent);
+}
+
+.sin-alertas {
+  text-align: center;
+  padding: 80px 24px;
+  color: var(--text-muted);
+}
+
+.sin-alertas .icon { font-size: 48px; margin-bottom: 16px; }
+.sin-alertas h2 { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 2px; margin-bottom: 8px; color: var(--text); }
+
+.categoria-bloque { margin-bottom: 40px; }
+
+.categoria-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.categoria-icon { font-size: 20px; }
+
+.categoria-label {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+.categoria-count {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  background: var(--bg3);
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.alerta-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  border-left: 3px solid transparent;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.alerta-card:hover { background: var(--bg3); }
+
+.alerta-titular {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+
+.alerta-detalle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.alerta-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+}
+
+.badge-cadena {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 7px;
+  color: var(--text-muted);
+}
+
+.badge-fuente { color: var(--text-muted); font-style: italic; }
+
+.alerta-link {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+.alerta-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+.historico-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.dia-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  text-decoration: none;
+  display: block;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.dia-card:hover { background: var(--bg3); border-color: var(--accent); }
+
+.dia-fecha {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 18px;
+  letter-spacing: 1px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.dia-alertas { font-size: 12px; color: var(--text-muted); }
+
+.dia-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.dia-sin-alertas .dia-dot { background: var(--border); }
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 20px 32px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+}
+</style>
+</head>
+<body>
+<header class="site-header"><div><div class="site-title">TV ALERTAS</div><div class="site-subtitle">Monitor de televisión española</div></div><a href="../index.html" class="nav-link">← Histórico</a></header>
+<main>
+<div class="fecha-display">SÁBADO 26 DE DICIEMBRE DE 2026</div>
+<div class="resumen-ejecutivo">El discurso de Navidad de Felipe VI arrasa con más de 5,5 millones y un 66,1% de cuota, mientras La 1 lidera Nochebuena con Telepasión y el especial de Raphael, y Antena 3 prepara un nuevo programa de famosos en cajas amarillas.</div>
+<div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">🎬</span><span class="categoria-label" style="color:#e8c547">Estrenos</span><span class="categoria-count">1</span></div><div class="alerta-card" style="border-left-color:#e8c547"><div class="alerta-titular"><a href="https://www.20minutos.es/television/antena-3-ya-promociona-programa-que-mete-famosos-cajas-amarillas-los-abandona-su-suerte-lugares-inhospitos_7077752_0.html" target="_blank" rel="noopener" class="alerta-link">Antena 3 ya promociona el programa en el que mete a famosos en cajas amarillas y los abandona a su suerte en lugares inhóspitos</a></div><div class='alerta-detalle'>Antena 3 lanza la promoción de un nuevo formato de aventuras con famosos aislados en cajas amarillas en lugares inhóspitos.</div><div class="alerta-meta"><span class='badge-cadena'>Antena 3</span><span class='badge-fuente'>20minutos TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">⭐</span><span class="categoria-label" style="color:#e847a3">Especiales / Galas</span><span class="categoria-count">3</span></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.20minutos.es/television/discurso-navidad-rey-felipe-vi-reune-mas-5-5-millones-espectadores-alcanza-un-66-1-cuota-pantalla_7077832_0.html" target="_blank" rel="noopener" class="alerta-link">El discurso de Navidad del rey Felipe VI reúne a más de 5,5 millones de espectadores y alcanza un 66,1% de cuota de pantalla</a></div><div class='alerta-detalle'>Emisión especial del discurso de Nochebuena en las cadenas; gana cuatro décimas de cuota pese al descenso del consumo televisivo respecto al año pasado.</div><div class="alerta-meta"><span class='badge-cadena'>Varias</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.formulatv.com/noticias/audiencias-jueves-24-diciembre-telepasion-raphael-139061/" target="_blank" rel="noopener" class="alerta-link">La 1 lidera la Nochebuena con 'Telepasión' y el especial de Raphael</a></div><div class='alerta-detalle'>Los especiales navideños de La 1 (Telepasión y el especial de Raphael) llevan a la cadena a ser la más vista del 24 de diciembre con un 14,3%.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>Fórmula TV</span></div></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.20minutos.es/television/mira-las-colaboraciones-mas-espectaculares-raphael-su-especial-navidad-arde-bogota-juanjo-bona-bisbal_7077764_0.html" target="_blank" rel="noopener" class="alerta-link">Mira las colaboraciones más espectaculares de Raphael en su especial de Navidad: Arde Bogotá, Juanjo Bona, Bisbal...</a></div><div class='alerta-detalle'>Especial navideño de Raphael en La 1 con colaboraciones musicales destacadas.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>20minutos TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">📋</span><span class="categoria-label" style="color:#e87347">Cambios de parrilla</span><span class="categoria-count">2</span></div><div class="alerta-card" style="border-left-color:#e87347"><div class="alerta-titular"><a href="https://www.20minutos.es/television/division-rtve-ana-maria-bordas-directora-contenidos-contra-retirada-eurovision-uer-hizo-que-le-pidieron_7077689_0.html" target="_blank" rel="noopener" class="alerta-link">División en RTVE: Bordas, directora de Contenidos, rechaza la retirada de Eurovisión y dice que "la UER hizo lo que le pidieron"</a></div><div class='alerta-detalle'>Discrepancias internas en RTVE sobre la retirada de Eurovisión, con implicaciones para la estrategia de contenidos de la corporación.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e87347"><div class="alerta-titular"><a href="https://www.20minutos.es/television/maria-patino-revela-que-existe-rivalidad-entre-los-colaboradores-sotano-queen-que-pronto-tendra-nuevo-trabajo_7077700_0.html" target="_blank" rel="noopener" class="alerta-link">María Patiño revela que existe "rivalidad" entre los colaboradores de 'El Sótano Queen' y que pronto tendrá nuevo trabajo</a></div><div class='alerta-detalle'>Patiño anuncia próximo nuevo trabajo, posible movimiento en la competencia televisiva.</div><div class="alerta-meta"><span class='badge-fuente'>20minutos TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">📊</span><span class="categoria-label" style="color:#47e87e">Récords</span><span class="categoria-count">3</span></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://www.20minutos.es/television/discurso-navidad-rey-felipe-vi-reune-mas-5-5-millones-espectadores-alcanza-un-66-1-cuota-pantalla_7077832_0.html" target="_blank" rel="noopener" class="alerta-link">El discurso de Navidad del rey Felipe VI reúne a más de 5,5 millones y un 66,1% de cuota</a></div><div class='alerta-detalle'>Máximo de cuota de pantalla del día, con 66,1% y cuatro décimas más que el año anterior.</div><div class="alerta-meta"><span class='badge-cadena'>Varias</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://www.formulatv.com/noticias/audiencias-viernes-25-diciembre-139060/" target="_blank" rel="noopener" class="alerta-link">'Mufasa' lidera La 1 con un 13,5% frente al 9,7% de 'Un funeral de locos' en Antena 3</a></div><div class='alerta-detalle'>El día de Navidad, la película de La 1 supera a la de Antena 3; Telediario 2 es lo más visto con 1.440.000 espectadores y un 13,5%, y las Temáticas de Pago son líderes del día con un 14,5%.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>Fórmula TV / Barlovento</span></div></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://barloventocomunicacion.es/audiencias-diarias/audiencias-24-de-diciembre-2026/" target="_blank" rel="noopener" class="alerta-link">Audiencias 24 de diciembre 2026</a></div><div class='alerta-detalle'>Antena 3 Noticias 1 es lo más visto de Nochebuena con 2.026.000 espectadores y un 23,1%, mientras La 1 es la cadena más vista del día con un 14,3%.</div><div class="alerta-meta"><span class='badge-cadena'>Antena 3</span><span class='badge-fuente'>Barlovento Comunicación</span></div></div></div>
+</main>
+<footer>Generado automáticamente · Fuentes: Barlovento, Fórmula TV, Vertele, DOS30</footer>
+</body>
+</html>

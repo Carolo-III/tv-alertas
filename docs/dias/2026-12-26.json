@@ -1,0 +1,80 @@
+{
+  "fecha": "2026-12-26",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "El discurso de Navidad de Felipe VI arrasa con más de 5,5 millones y un 66,1% de cuota, mientras La 1 lidera Nochebuena con Telepasión y el especial de Raphael, y Antena 3 prepara un nuevo programa de famosos en cajas amarillas.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "Antena 3 ya promociona el programa en el que mete a famosos en cajas amarillas y los abandona a su suerte en lugares inhóspitos",
+        "cadena": "Antena 3",
+        "detalle": "Antena 3 lanza la promoción de un nuevo formato de aventuras con famosos aislados en cajas amarillas en lugares inhóspitos.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/antena-3-ya-promociona-programa-que-mete-famosos-cajas-amarillas-los-abandona-su-suerte-lugares-inhospitos_7077752_0.html"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "El discurso de Navidad del rey Felipe VI reúne a más de 5,5 millones de espectadores y alcanza un 66,1% de cuota de pantalla",
+        "cadena": "Varias",
+        "detalle": "Emisión especial del discurso de Nochebuena en las cadenas; gana cuatro décimas de cuota pese al descenso del consumo televisivo respecto al año pasado.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/discurso-navidad-rey-felipe-vi-reune-mas-5-5-millones-espectadores-alcanza-un-66-1-cuota-pantalla_7077832_0.html"
+      },
+      {
+        "titular": "La 1 lidera la Nochebuena con 'Telepasión' y el especial de Raphael",
+        "cadena": "La 1",
+        "detalle": "Los especiales navideños de La 1 (Telepasión y el especial de Raphael) llevan a la cadena a ser la más vista del 24 de diciembre con un 14,3%.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-jueves-24-diciembre-telepasion-raphael-139061/"
+      },
+      {
+        "titular": "Mira las colaboraciones más espectaculares de Raphael en su especial de Navidad: Arde Bogotá, Juanjo Bona, Bisbal...",
+        "cadena": "La 1",
+        "detalle": "Especial navideño de Raphael en La 1 con colaboraciones musicales destacadas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/mira-las-colaboraciones-mas-espectaculares-raphael-su-especial-navidad-arde-bogota-juanjo-bona-bisbal_7077764_0.html"
+      }
+    ],
+    "entrevistas": [],
+    "parrilla": [
+      {
+        "titular": "División en RTVE: Bordas, directora de Contenidos, rechaza la retirada de Eurovisión y dice que \"la UER hizo lo que le pidieron\"",
+        "cadena": "La 1",
+        "detalle": "Discrepancias internas en RTVE sobre la retirada de Eurovisión, con implicaciones para la estrategia de contenidos de la corporación.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/division-rtve-ana-maria-bordas-directora-contenidos-contra-retirada-eurovision-uer-hizo-que-le-pidieron_7077689_0.html"
+      },
+      {
+        "titular": "María Patiño revela que existe \"rivalidad\" entre los colaboradores de 'El Sótano Queen' y que pronto tendrá nuevo trabajo",
+        "cadena": "",
+        "detalle": "Patiño anuncia próximo nuevo trabajo, posible movimiento en la competencia televisiva.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/maria-patino-revela-que-existe-rivalidad-entre-los-colaboradores-sotano-queen-que-pronto-tendra-nuevo-trabajo_7077700_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "El discurso de Navidad del rey Felipe VI reúne a más de 5,5 millones y un 66,1% de cuota",
+        "cadena": "Varias",
+        "detalle": "Máximo de cuota de pantalla del día, con 66,1% y cuatro décimas más que el año anterior.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/discurso-navidad-rey-felipe-vi-reune-mas-5-5-millones-espectadores-alcanza-un-66-1-cuota-pantalla_7077832_0.html"
+      },
+      {
+        "titular": "'Mufasa' lidera La 1 con un 13,5% frente al 9,7% de 'Un funeral de locos' en Antena 3",
+        "cadena": "La 1",
+        "detalle": "El día de Navidad, la película de La 1 supera a la de Antena 3; Telediario 2 es lo más visto con 1.440.000 espectadores y un 13,5%, y las Temáticas de Pago son líderes del día con un 14,5%.",
+        "fuente": "Fórmula TV / Barlovento",
+        "url": "https://www.formulatv.com/noticias/audiencias-viernes-25-diciembre-139060/"
+      },
+      {
+        "titular": "Audiencias 24 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "Antena 3 Noticias 1 es lo más visto de Nochebuena con 2.026.000 espectadores y un 23,1%, mientras La 1 es la cadena más vista del día con un 14,3%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-24-de-diciembre-2026/"
+      }
+    ]
+  }
+}
