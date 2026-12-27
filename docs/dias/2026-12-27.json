@@ -1,0 +1,79 @@
+{
+  "fecha": "2026-12-27",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "El discurso de Navidad de Felipe VI reúne a más de 5,5 millones de espectadores y un 66,1% de cuota, mientras La 2 sorprende con Clint Eastwood tras su muerte y supera a Telecinco el sábado 26.",
+  "alertas": {
+    "estrenos": [],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "El discurso de Navidad del rey Felipe VI reúne a más de 5,5 millones de espectadores y alcanza un 66,1% de cuota de pantalla",
+        "cadena": "Varias",
+        "detalle": "Emisión conjunta del tradicional mensaje navideño del Rey, con gran seguimiento pese al descenso del consumo televisivo.",
+        "fuente": "20minutos TV / DOS30",
+        "url": "https://www.20minutos.es/television/discurso-navidad-rey-felipe-vi-reune-mas-5-5-millones-espectadores-alcanza-un-66-1-cuota-pantalla_7077832_0.html"
+      },
+      {
+        "titular": "Samantha Vallejo-Nágera, su hijo Roscón y la familia de Blanca Fernández Ochoa visitan ¡De viernes! el día de Navidad",
+        "cadena": "Telecinco",
+        "detalle": "¡De viernes! se emitió el día de Navidad con invitados de perfil familiar y entrevistas como la de Maite Galdeano, que han generado repercusión en medios.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/lola-fernandez-ochoa-confiesa-que-mas-echa-menos-su-hermana-blanca-siempre-ha-estado_7077935_0.html"
+      }
+    ],
+    "entrevistas": [],
+    "parrilla": [
+      {
+        "titular": "La 2 da la sorpresa con Clint Eastwood y supera a 'Uncharted' en Telecinco",
+        "cadena": "La 2",
+        "detalle": "El cine de Clint Eastwood en La 2 el sábado 26 supera a la película de Telecinco, el mismo día en que se conoció la muerte del actor y director a los 96 años.",
+        "fuente": "Fórmula TV / eCartelera",
+        "url": "https://www.formulatv.com/noticias/audiencias-sabado-26-diciembre-clint-eastwood-la-2-139066/"
+      },
+      {
+        "titular": "'Mufasa' lidera La 1 con un 13,5% frente al 9,7% de 'Un funeral de locos' en Antena 3",
+        "cadena": "La 1",
+        "detalle": "Duelo de cine en la noche de Navidad (25 de diciembre), con victoria de La 1 sobre Antena 3.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-viernes-25-diciembre-139060/"
+      }
+    ],
+    "records": [
+      {
+        "titular": "El discurso del Rey gana cuatro décimas de cuota (66,1%) pese al descenso del consumo televisivo",
+        "cadena": "Varias",
+        "detalle": "Más de 5,5 millones de espectadores y 66,1% de cuota, por encima del año anterior en share pese a que se ve menos televisión.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/discurso-navidad-rey-felipe-vi-reune-mas-5-5-millones-espectadores-alcanza-un-66-1-cuota-pantalla_7077832_0.html"
+      },
+      {
+        "titular": "Audiencias 26 de diciembre 2026: Antena 3 Noticias 1 Fin de Semana, lo más visto",
+        "cadena": "Antena 3",
+        "detalle": "1.837.000 espectadores y 23,3% de cuota. Las Temáticas de Pago lideran el día con un 14,2%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-26-de-diciembre-2026/"
+      },
+      {
+        "titular": "Audiencias 25 de diciembre 2026: Teledario 2 de La 1 lo más visto, con las Temáticas de Pago como cadena líder",
+        "cadena": "La 1",
+        "detalle": "El Telediario 2 reúne a 1.440.000 espectadores (13,5%). Las Temáticas de Pago lideran el día con un 14,5%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-25-de-diciembre-2026/"
+      },
+      {
+        "titular": "Audiencias 24 de diciembre 2026: La 1 cadena más vista del día",
+        "cadena": "La 1",
+        "detalle": "La 1 lidera Nochebuena con un 14,3%. Antena 3 Noticias 1 es lo más visto, con 2.026.000 espectadores y un 23,1%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-24-de-diciembre-2026/"
+      },
+      {
+        "titular": "Iñaki López: así ha protagonizado el milagro de la Navidad en la tele",
+        "cadena": "laSexta",
+        "detalle": "El presentador de laSexta es destacado como protagonista televisivo de la Navidad, aunque el titular no ofrece datos concretos.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/inaki-lopez-asi-ha-protagonizado-milagro-navidad-tele_7077247_3.html"
+      }
+    ]
+  }
+}
