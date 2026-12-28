@@ -1,0 +1,73 @@
+{
+  "fecha": "2026-12-28",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "Semana navideña de cine en TV con 'Wicked' sin brillo en La 1 y La 2 superando a Telecinco con Clint Eastwood, mientras se calienta la antesala de las Campanadas y 'GH VIP' prepara una gala extraordinaria el martes.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'El secreto' domina la noche del domingo mientras 'Wicked' no destaca en La 1",
+        "cadena": "La 1",
+        "detalle": "La película 'Wicked' en La 1 no logra destacar en el prime time del domingo 27, que domina 'El secreto'.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-domingo-27-diciembre-wicked-el-secreto-139070/"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Chicote desmiente los rumores sobre lo que cobra por las Campanadas: \"Nada. Tanto Pedroche como yo tenemos contrato\"",
+        "cadena": "Antena 3",
+        "detalle": "Chicote y Pedroche presentan las Campanadas de Nochevieja y, según él, cobran lo mismo. La previa de la noche clave de fin de año ya genera conversación.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/chicote-desmiente-los-rumores-sobre-que-cobra-por-las-camapandas-nada-tanto-pedroche-como-yo-tenemos-contrato_7078363_0.html"
+      },
+      {
+        "titular": "Iberia protagonizará el último anuncio del año antes de las Campanadas por su centenario",
+        "cadena": "Varias",
+        "detalle": "Iberia tendrá el último spot del año, minutos antes de las doce campanadas. Ana Torroja interpretará 'Un año más' y otros temas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/iberia-protagonizara-ultimo-anuncio-ano-antes-las-campanadas-por-su-centenario_7078244_0.html"
+      },
+      {
+        "titular": "Una décima de infarto sacude 'GH VIP' tras las salvaciones y estos son los nominados: \"Habrá nuevas sorpresas\"",
+        "cadena": "Telecinco",
+        "detalle": "Náyades Lospitao, Arturo Requejo y Lía Romero están nominados. El público decidirá el martes en una gala extraordinaria. Gerard Arias llega como huésped.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/una-decima-infarto-sacude-gh-vip-tras-las-salvaciones-estos-son-los-nominados-habra-nuevas-sorpresas_7078148_0.html"
+      },
+      {
+        "titular": "DISCURSO DEL REY 2026",
+        "cadena": "Varias",
+        "detalle": "Análisis de DOS30 sobre el tradicional discurso navideño del Rey, emitido en todas las cadenas.",
+        "fuente": "DOS30",
+        "url": "https://www.dos30.com/actualidad/2026/12/26/discurso-del-rey-2026/"
+      }
+    ],
+    "entrevistas": [],
+    "parrilla": [
+      {
+        "titular": "'GH VIP' junta a un ex, una compañera distanciada y muchos reproches como huéspedes",
+        "cadena": "Telecinco",
+        "detalle": "Gerard Arias entra como huésped en Tres Cantos, donde está Náyades Lospitao, con quien tiene temas pendientes. Es un movimiento para dinamizar el reality.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gh-vip-junta-un-ex-una-companera-distanciada-muchos-reproches-como-huespedes-ahora-tenemos-relacion-nula_7078149_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "La 2 da la sorpresa con Clint Eastwood y supera a 'Uncharted' en Telecinco",
+        "cadena": "La 2",
+        "detalle": "En el prime time del sábado 26, el cine de Clint Eastwood en La 2 supera a la película 'Uncharted' de Telecinco.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-sabado-26-diciembre-clint-eastwood-la-2-139066/"
+      },
+      {
+        "titular": "'El secreto' domina la noche del domingo mientras 'Wicked' no destaca en La 1",
+        "cadena": "",
+        "detalle": "'El secreto' lidera el domingo 27 por la noche. 'Wicked' en La 1 queda sin protagonismo en audiencia.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-domingo-27-diciembre-wicked-el-secreto-139070/"
+      }
+    ]
+  }
+}
