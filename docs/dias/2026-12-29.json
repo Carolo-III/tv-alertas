@@ -1,0 +1,102 @@
+{
+  "fecha": "2026-12-29",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "La Gala Inocente 2026 y 'En tierra lejana' se reparten el prime time del lunes con un 11,3%, mientras Mediaset mueve 'Código 10' de Cuatro a Telecinco para 2027 y RTVE ultima 'La casa de la música' para Nochevieja.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'GH VIP' junta a un ex, una compañera distanciada y muchos reproches como huéspedes",
+        "cadena": "Telecinco",
+        "detalle": "Gerard Arias llega como huésped a Tres Cantos, donde se reencuentra con Náyades Lospitao, con quien arrastra temas pendientes.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/gh-vip-junta-un-ex-una-companera-distanciada-muchos-reproches-como-huespedes-ahora-tenemos-relacion-nula_7078149_0.html"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "RTVE desvela los artistas de 'La casa de la música' para despedir 2026: David Bisbal, Pablo Alborán, Judeline...",
+        "cadena": "La 1",
+        "detalle": "Especial musical de Nochevieja justo antes de las uvas, con disponibilidad posterior en RTVE Play.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/rtve-desvela-los-artistas-casa-musica-para-despedir-2026-david-bisbal-pablo-alboran-judeline_7078602_0.html"
+      },
+      {
+        "titular": "Iberia protagonizará el último anuncio del año antes de las Campanadas por su centenario",
+        "cadena": "Varias",
+        "detalle": "Ana Torroja interpretará 'Un año más' minutos antes de las doce campanadas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/iberia-protagonizara-ultimo-anuncio-ano-antes-las-campanadas-por-su-centenario_7078244_0.html"
+      },
+      {
+        "titular": "Chicote desmiente los rumores sobre lo que cobra por las Campanadas",
+        "cadena": "Antena 3",
+        "detalle": "Chicote asegura que tanto él como Pedroche tienen contrato y cobran lo mismo de cara a las Campanadas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/chicote-desmiente-los-rumores-sobre-que-cobra-por-las-camapandas-nada-tanto-pedroche-como-yo-tenemos-contrato_7078363_0.html"
+      },
+      {
+        "titular": "La Gala Inocente 2026 y 'En tierra lejana' se reparten la noche del lunes con un 11,3%",
+        "cadena": "La 1",
+        "detalle": "La Gala Inocente 2026 se emitió el 28 de diciembre y empató en el prime time con 'En tierra lejana', ambos con un 11,3%.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-lunes-28-diciembre-gala-inocente-2026-139081/"
+      }
+    ],
+    "entrevistas": [
+      {
+        "titular": "El cantante Yotuel Romero, tras los bombardeos de Trump: \"El cubano está deseando la libertad como quiera que venga\"",
+        "cadena": "",
+        "detalle": "Entrevista en 'El comité' sobre Cuba tras los bombardeos de Trump.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/cantante-yotuel-romero-tras-los-bombardeos-trump-cubano-esta-deseando-libertad-como-quiera-que-venga_7078541_0.html"
+      },
+      {
+        "titular": "La cubana Dina Stars reconoce presiones tras su detención en 2021",
+        "cadena": "",
+        "detalle": "Dina Stars desmiente en 'El comité' el directo en el que dijo estar bien tras su detención.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/cubana-dina-stars-reconoce-presiones-tras-su-detencion-2021-fui-obligada-decir-que-estaba-bien-directo_7078540_0.html"
+      },
+      {
+        "titular": "Desiderio, el octogenario que se defendió con su muleta del ataque en Bilbao",
+        "cadena": "Antena 3",
+        "detalle": "Testimonio en 'Y ahora Sonsoles' del jubilado que se hizo viral por defenderse de un ataque en Bilbao.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/disiderio-octogenario-que-se-defendio-con-su-muleta-ataque-bilbao-pare-con-mi-muleta_7078472_0.html"
+      }
+    ],
+    "parrilla": [
+      {
+        "titular": "Mediaset premia a Nacho Abad y mueve 'Código 10' a Telecinco tras cuatro años de emisión en Cuatro",
+        "cadena": "Telecinco",
+        "detalle": "El cambio de cadena para 2027 afectará a los espacios de Risto Mejide y Jesús Calleja.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/mediaset-premia-nacho-abad-mueve-codigo-10-telecinco-tras-cuatro-anos-emision-cuatro_7078466_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "Audiencias 28 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "Antena 3 Noticias 1 fue lo más visto del lunes con 2.251.000 espectadores y un 23,5%. Antena 3 fue la cadena líder del día con un 12,7%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-28-de-diciembre-2026/"
+      },
+      {
+        "titular": "Audiencias 27 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "Antena 3 Noticias 1 Fin de Semana lideró el domingo con 1.825.000 espectadores y un 21,1%. Las temáticas de pago fueron el conjunto más visto del día, con un 15,9%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-27-de-diciembre-2026/"
+      },
+      {
+        "titular": "'El secreto' domina la noche del domingo mientras 'Wicked' no destaca en La 1",
+        "cadena": "Varias",
+        "detalle": "'Wicked' no logró destacar en La 1 el domingo 27, y 'El secreto' lideró la noche.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-domingo-27-diciembre-wicked-el-secreto-139070/"
+      }
+    ]
+  }
+}
