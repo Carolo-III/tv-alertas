@@ -1,0 +1,94 @@
+{
+  "fecha": "2026-12-30",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "La 1 recupera el liderazgo anual de audiencia tras 15 años (por tres décimas sobre Antena 3) con Telecinco en mínimo histórico, mientras las cadenas ultiman sus especiales de Nochevieja y Telecinco avanza sus apuestas para 2027.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "Telecinco presenta sus apuestas para 2027: nuevas ediciones de sus formatos estrella y tres proyectos inéditos",
+        "cadena": "Telecinco",
+        "detalle": "Mantiene sus formatos conocidos y prepara tres novedades: 'Tempting Fortune', 'Los 200: Uno contra la masa' y la serie 'Cabeza alta'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/telecinco-presenta-sus-apuestas-para-2027-nuevas-ediciones-sus-formatos-estrella-tres-proyectos-ineditos_7079122_0.html"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "'Feliz Año Neox' despide 2026 con sus precampanadas junto a Eduardo Navarrete y Pilar Vidal y un especial de 'El Club de Flo'",
+        "cadena": "Neox (Atresmedia)",
+        "detalle": "Especial tradicional este 30 de diciembre con monólogos y retransmisión desde la Puerta del Sol.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/feliz-ano-neox-despide-2026-con-sus-precampanadas-junto-eduardo-navarrete-pilar-vidal-un-especial-club-flo_7079027_0.html"
+      },
+      {
+        "titular": "RTVE desvela los artistas de 'La casa de la música' para despedir 2026: David Bisbal, Pablo Alborán, Judeline...",
+        "cadena": "La 1",
+        "detalle": "Especial musical en Nochevieja justo antes de las uvas, disponible después en RTVE Play.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/rtve-desvela-los-artistas-casa-musica-para-despedir-2026-david-bisbal-pablo-alboran-judeline_7078602_0.html"
+      },
+      {
+        "titular": "Miki Nadal ya ha visto el vestido de Cristina Pedroche para las Campanadas",
+        "cadena": "Antena 3",
+        "detalle": "Previa de las Campanadas de Nochevieja de Antena 3; Pedroche enseña su estilismo a Nadal antes de su presentación pública.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/miki-nadal-ya-ha-visto-vestido-cristina-pedroche-para-las-campanadas-es-mas-bonito-todos-los-que-ha-llevado_7078843_0.html"
+      },
+      {
+        "titular": "La Gala Inocente 2026 y 'En tierra lejana' se reparten la noche del lunes con un 11,3%",
+        "cadena": "La 1 / Antena 3",
+        "detalle": "La Gala Inocente 2026 compite con 'En tierra lejana' en el prime time del 28 de diciembre.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-lunes-28-diciembre-gala-inocente-2026-139081/"
+      },
+      {
+        "titular": "Iker Jiménez interrumpe sus vacaciones en Miami y entra en 'Horizonte' desde el exilio cubano",
+        "cadena": "Cuatro",
+        "detalle": "Conexión en directo desde Miami, junto a Carmen Porter, en 'Horizonte' tras los bombardeos de Trump en Cuba.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/iker-jimenez-interrumpe-sus-vacaciones-miami-entra-horizonte-desde-exilio-cubano-imagen-que-tiene-espana-es_7078976_0.html"
+      }
+    ],
+    "entrevistas": [],
+    "parrilla": [
+      {
+        "titular": "Las lágrimas inundan 'Pasapalabra' tras la eliminación de Sergio Lapuente después de 20 programas",
+        "cadena": "Antena 3",
+        "detalle": "Salida de un concursante tras 20 programas en 'La Silla Azul'; cambio relevante en la dinámica del concurso.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/las-lagrimas-inundan-pasapalabra-tras-eliminacion-sergio-lapuente-despues-20-programas_7079065_0.html"
+      },
+      {
+        "titular": "El expulsado de 'GH VIP' estalla en plena Nochevieja anticipada",
+        "cadena": "Telecinco",
+        "detalle": "Expulsión en 'GH VIP' durante una Nochevieja anticipada en el reality.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/expulsado-gh-vip-estalla-plena-nochevieja-anticipada-me-parece-injustisimo_7078934_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "Audiencias de 2026: La 1 recupera el liderazgo 15 años después, con Antena 3 muy cerca y Telecinco en mínimo histórico",
+        "cadena": "La 1",
+        "detalle": "TVE arrebata a Antena 3 un liderazgo de cuatro años por solo tres décimas; Telecinco marca mínimo histórico anual.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/audiencias-2026-1-recupera-liderazgo-15-anos-despues-con-antena-3-muy-cerca-telecinco-minimo-historico_7079116_0.html"
+      },
+      {
+        "titular": "'La cena de los idiotas' en La 1 cae y se ve superado por 'En tierra lejana' en Antena 3",
+        "cadena": "La 1 / Antena 3",
+        "detalle": "El prime time del martes 29 de diciembre se salda con caída del programa de La 1 y victoria de la ficción de Antena 3.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-martes-29-diciembre-cena-idiotas-139089/"
+      },
+      {
+        "titular": "Audiencias 29 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "Antena 3 Noticias 1 lo más visto con 2.139.000 espectadores y 24,4%; las Temáticas de Pago lideran el día con un 12,5%, por delante de las generalistas.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-29-de-diciembre-2026/"
+      }
+    ]
+  }
+}
