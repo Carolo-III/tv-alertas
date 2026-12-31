@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1.0'>
+<title>TV Alertas — Jueves 31 de diciembre de 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0a0a0b;
+  --bg2: #111113;
+  --bg3: #1a1a1d;
+  --border: #2a2a2e;
+  --text: #e8e8ec;
+  --text-muted: #6b6b78;
+  --accent: #e8c547;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.site-header {
+  border-bottom: 1px solid var(--border);
+  padding: 20px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  background: rgba(10,10,11,0.95);
+  backdrop-filter: blur(8px);
+  z-index: 100;
+}
+
+.site-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 24px;
+  letter-spacing: 2px;
+  color: var(--accent);
+}
+
+.site-subtitle {
+  font-size: 12px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.nav-link {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+}
+.nav-link:hover { color: var(--accent); }
+
+main { max-width: 900px; margin: 0 auto; padding: 40px 24px; }
+
+.fecha-display {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px;
+  letter-spacing: 3px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.resumen-ejecutivo {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin-bottom: 40px;
+  padding-left: 16px;
+  border-left: 3px solid var(--accent);
+}
+
+.sin-alertas {
+  text-align: center;
+  padding: 80px 24px;
+  color: var(--text-muted);
+}
+
+.sin-alertas .icon { font-size: 48px; margin-bottom: 16px; }
+.sin-alertas h2 { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 2px; margin-bottom: 8px; color: var(--text); }
+
+.categoria-bloque { margin-bottom: 40px; }
+
+.categoria-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.categoria-icon { font-size: 20px; }
+
+.categoria-label {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+.categoria-count {
+  font-size: 12px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  background: var(--bg3);
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.alerta-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 20px;
+  margin-bottom: 10px;
+  border-left: 3px solid transparent;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.alerta-card:hover { background: var(--bg3); }
+
+.alerta-titular {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+
+.alerta-detalle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.alerta-meta {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+}
+
+.badge-cadena {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 7px;
+  color: var(--text-muted);
+}
+
+.badge-fuente { color: var(--text-muted); font-style: italic; }
+
+.alerta-link {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+.alerta-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+.historico-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.dia-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  text-decoration: none;
+  display: block;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.dia-card:hover { background: var(--bg3); border-color: var(--accent); }
+
+.dia-fecha {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 18px;
+  letter-spacing: 1px;
+  color: var(--text);
+  margin-bottom: 4px;
+}
+
+.dia-alertas { font-size: 12px; color: var(--text-muted); }
+
+.dia-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.dia-sin-alertas .dia-dot { background: var(--border); }
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 20px 32px;
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+}
+</style>
+</head>
+<body>
+<header class="site-header"><div><div class="site-title">TV ALERTAS</div><div class="site-subtitle">Monitor de televisión española</div></div><a href="../index.html" class="nav-link">← Histórico</a></header>
+<main>
+<div class="fecha-display">JUEVES 31 DE DICIEMBRE DE 2026</div>
+<div class="resumen-ejecutivo">La 1 cierra 2026 como cadena líder por primera vez en 15 años gracias al Mundial, Telecinco marca mínimo histórico y cancela 'Vamos a ver', mientras las cadenas ultiman sus Campanadas y presentan sus apuestas para 2027.</div>
+<div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">🎬</span><span class="categoria-label" style="color:#e8c547">Estrenos</span><span class="categoria-count">3</span></div><div class="alerta-card" style="border-left-color:#e8c547"><div class="alerta-titular"><a href="https://www.20minutos.es/television/me-resbala-ya-tiene-fecha-para-su-estreno-1-con-yolanda-ramos-frente_7079489_0.html" target="_blank" rel="noopener" class="alerta-link">'Me resbala' ya tiene fecha de estreno en La 1 con Yolanda Ramos al frente</a></div><div class='alerta-detalle'>El concurso de humor regresa con un nuevo rostro al frente (Yolanda Ramos) y un reparto de cómicos conocidos.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e8c547"><div class="alerta-titular"><a href="https://www.20minutos.es/television/telecinco-presenta-sus-apuestas-para-2027-nuevas-ediciones-sus-formatos-estrella-tres-proyectos-ineditos_7079122_0.html" target="_blank" rel="noopener" class="alerta-link">Telecinco presenta sus apuestas para 2027: nuevas ediciones de sus formatos estrella y tres proyectos inéditos</a></div><div class='alerta-detalle'>Mantiene sus formatos más conocidos y prepara tres novedades: 'Tempting Fortune', 'Los 200: Uno contra la masa' y la serie 'Cabeza alta'.</div><div class="alerta-meta"><span class='badge-cadena'>Telecinco</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e8c547"><div class="alerta-titular"><a href="https://www.20minutos.es/television/telecinco-cancela-vamos-ver-programa-patricia-pardo-no-estoy-mi-mejor-momento-me-refugio-mi-marido-fe_7079270_0.html" target="_blank" rel="noopener" class="alerta-link">Telecinco sustituye 'Vamos a ver' por 'Forum: la vida a juicio'</a></div><div class='alerta-detalle'>Tras las Navidades llega 'Forum: la vida a juicio' en la franja que ocupaba el programa de Patricia Pardo.</div><div class="alerta-meta"><span class='badge-cadena'>Telecinco</span><span class='badge-fuente'>20minutos TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">⭐</span><span class="categoria-label" style="color:#e847a3">Especiales / Galas</span><span class="categoria-count">6</span></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.20minutos.es/television/asi-seran-las-campanadas-para-recibir-2027-estos-son-los-presentadores-que-daran-las-uvas-cada-cadena_7069915_0.html" target="_blank" rel="noopener" class="alerta-link">Así serán las Campanadas para recibir el 2027: los presentadores que darán las uvas en cada cadena</a></div><div class='alerta-detalle'>Las cadenas tienen definidos sus presentadores y sus localizaciones, desde la Puerta del Sol hasta Elche y Santiago.</div><div class="alerta-meta"><span class='badge-cadena'>Varias</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.20minutos.es/television/selecto-circulo-cristina-pedroche-que-ya-conoce-su-vestido-las-campanadas-solo-miki-mi-padre-josie_7079233_0.html" target="_blank" rel="noopener" class="alerta-link">El selecto círculo de Cristina Pedroche que ya conoce su vestido de las Campanadas</a></div><div class='alerta-detalle'>Pedroche ha revelado en 'Zapeando' quiénes conocen su vestido para las Campanadas.</div><div class="alerta-meta"><span class='badge-cadena'>Antena 3</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.20minutos.es/television/feliz-ano-neox-despide-2026-con-sus-precampanadas-junto-eduardo-navarrete-pilar-vidal-un-especial-club-flo_7079027_0.html" target="_blank" rel="noopener" class="alerta-link">'Feliz Año Neox' despide 2026 con sus precampanadas y un especial de 'El Club de Flo'</a></div><div class='alerta-detalle'>Especial con Eduardo Navarrete y Pilar Vidal el 30 de diciembre, con monólogos y conexión desde la Puerta del Sol.</div><div class="alerta-meta"><span class='badge-cadena'>Neox</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.20minutos.es/television/broma-ines-hernand-juan-carlos-rivero-las-precampanadas-rtve-eres-jesus-vazquez-pero-mas-hetero-vintage_7079472_0.html" target="_blank" rel="noopener" class="alerta-link">Las precampanadas de RTVE con Inés Hernand y Juan Carlos Rivero</a></div><div class='alerta-detalle'>Celebración anticipada con bromas sobre sus sustitutos y repaso a la actualidad.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.20minutos.es/television/roro-debuta-como-humorista-especial-precampanadas-neox-hoy-pablo-le-apetecia-un-monologo_7079443_0.html" target="_blank" rel="noopener" class="alerta-link">RoRo debuta como humorista en el especial precampanadas de Neox</a></div><div class='alerta-detalle'>La creadora de contenido participa con un monólogo en el especial de Nochevieja.</div><div class="alerta-meta"><span class='badge-cadena'>Neox</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e847a3"><div class="alerta-titular"><a href="https://www.20minutos.es/television/iker-jimenez-interrumpe-sus-vacaciones-miami-entra-horizonte-desde-exilio-cubano-imagen-que-tiene-espana-es_7078976_0.html" target="_blank" rel="noopener" class="alerta-link">Iker Jiménez interrumpe sus vacaciones en Miami y entra en 'Horizonte' desde el exilio cubano</a></div><div class='alerta-detalle'>Entrada en directo desde Miami, junto a Carmen Porter, en el programa de Cuatro.</div><div class="alerta-meta"><span class='badge-cadena'>Cuatro</span><span class='badge-fuente'>20minutos TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">📋</span><span class="categoria-label" style="color:#e87347">Cambios de parrilla</span><span class="categoria-count">3</span></div><div class="alerta-card" style="border-left-color:#e87347"><div class="alerta-titular"><a href="https://www.20minutos.es/television/telecinco-cancela-vamos-ver-programa-patricia-pardo-no-estoy-mi-mejor-momento-me-refugio-mi-marido-fe_7079270_0.html" target="_blank" rel="noopener" class="alerta-link">Telecinco cancela 'Vamos a ver', el programa de Patricia Pardo</a></div><div class='alerta-detalle'>Dejará de emitirse al terminar las Navidades y lo sustituye 'Forum: la vida a juicio'.</div><div class="alerta-meta"><span class='badge-cadena'>Telecinco</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e87347"><div class="alerta-titular"><a href="https://www.20minutos.es/television/marta-riesco-toma-las-riendas-sotano-ante-ausencia-maria-patino-han-pasado-muchisimas-cosas_7079197_0.html" target="_blank" rel="noopener" class="alerta-link">Marta Riesco toma las riendas de 'El sótano' ante la ausencia de María Patiño</a></div><div class='alerta-detalle'>Cambio de presentación en el programa durante la ausencia de Patiño, con foco en cómo despedirán 2026.</div><div class="alerta-meta"><span class='badge-cadena'>Telecinco</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#e87347"><div class="alerta-titular"><a href="https://www.20minutos.es/television/las-lagrimas-inundan-pasapalabra-tras-eliminacion-sergio-lapuente-despues-20-programas_7079065_0.html" target="_blank" rel="noopener" class="alerta-link">Las lágrimas inundan 'Pasapalabra' tras la eliminación de Sergio Lapuente después de 20 programas</a></div><div class='alerta-detalle'>Cambio relevante en la dinámica del concurso tras la salida de un concursante que llevaba 20 programas.</div><div class="alerta-meta"><span class='badge-cadena'>Antena 3</span><span class='badge-fuente'>20minutos TV</span></div></div></div><div class="categoria-bloque"><div class="categoria-header"><span class="categoria-icon">📊</span><span class="categoria-label" style="color:#47e87e">Récords</span><span class="categoria-count">4</span></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://www.20minutos.es/television/audiencias-2026-1-recupera-liderazgo-15-anos-despues-con-antena-3-muy-cerca-telecinco-minimo-historico_7079116_0.html" target="_blank" rel="noopener" class="alerta-link">Audiencias de 2026: La 1 recupera el liderazgo tras 15 años gracias al Mundial, con Antena 3 muy cerca y Telecinco en mínimo histórico</a></div><div class='alerta-detalle'>La 1 supera a Antena 3 por solo tres décimas y rompe cuatro años de liderazgo de Antena 3; Atresmedia sigue como grupo líder y Telecinco marca mínimo histórico.</div><div class="alerta-meta"><span class='badge-cadena'>Varias</span><span class='badge-fuente'>20minutos TV</span></div></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://www.formulatv.com/noticias/audiencias-martes-29-diciembre-cena-idiotas-139089/" target="_blank" rel="noopener" class="alerta-link">'La cena de los idiotas' en La 1 cae y se ve superado por 'En tierra lejana' en Antena 3</a></div><div class='alerta-detalle'>Caída del programa de La 1 en la noche del 29 de diciembre, superado por la película de Antena 3.</div><div class="alerta-meta"><span class='badge-cadena'>La 1</span><span class='badge-fuente'>Fórmula TV</span></div></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://www.formulatv.com/noticias/audiencias-miercoles-30-diciembre-el-hormiguero-139094/" target="_blank" rel="noopener" class="alerta-link">'El hormiguero' supera el millón y 'Hitster' lidera frente a 'Vacaciones de verano'</a></div><div class='alerta-detalle'>Datos de audiencia del miércoles 30 de diciembre, con 'El hormiguero' por encima del millón de espectadores.</div><div class="alerta-meta"><span class='badge-cadena'>Antena 3</span><span class='badge-fuente'>Fórmula TV</span></div></div><div class="alerta-card" style="border-left-color:#47e87e"><div class="alerta-titular"><a href="https://barloventocomunicacion.es/audiencias-diarias/audiencias-30-de-diciembre-2026/" target="_blank" rel="noopener" class="alerta-link">Audiencias 30 de diciembre 2026: Antena 3 Noticias 1 lo más visto</a></div><div class='alerta-detalle'>2.083.000 espectadores y 24,5% de cuota; las temáticas de pago son la opción más vista del día con un 13%.</div><div class="alerta-meta"><span class='badge-cadena'>Antena 3</span><span class='badge-fuente'>Barlovento Comunicación</span></div></div></div>
+</main>
+<footer>Generado automáticamente · Fuentes: Barlovento, Fórmula TV, Vertele, DOS30</footer>
+</body>
+</html>

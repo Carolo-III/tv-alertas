@@ -1,0 +1,129 @@
+{
+  "fecha": "2026-12-31",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "La 1 cierra 2026 como cadena líder por primera vez en 15 años gracias al Mundial, Telecinco marca mínimo histórico y cancela 'Vamos a ver', mientras las cadenas ultiman sus Campanadas y presentan sus apuestas para 2027.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'Me resbala' ya tiene fecha de estreno en La 1 con Yolanda Ramos al frente",
+        "cadena": "La 1",
+        "detalle": "El concurso de humor regresa con un nuevo rostro al frente (Yolanda Ramos) y un reparto de cómicos conocidos.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/me-resbala-ya-tiene-fecha-para-su-estreno-1-con-yolanda-ramos-frente_7079489_0.html"
+      },
+      {
+        "titular": "Telecinco presenta sus apuestas para 2027: nuevas ediciones de sus formatos estrella y tres proyectos inéditos",
+        "cadena": "Telecinco",
+        "detalle": "Mantiene sus formatos más conocidos y prepara tres novedades: 'Tempting Fortune', 'Los 200: Uno contra la masa' y la serie 'Cabeza alta'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/telecinco-presenta-sus-apuestas-para-2027-nuevas-ediciones-sus-formatos-estrella-tres-proyectos-ineditos_7079122_0.html"
+      },
+      {
+        "titular": "Telecinco sustituye 'Vamos a ver' por 'Forum: la vida a juicio'",
+        "cadena": "Telecinco",
+        "detalle": "Tras las Navidades llega 'Forum: la vida a juicio' en la franja que ocupaba el programa de Patricia Pardo.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/telecinco-cancela-vamos-ver-programa-patricia-pardo-no-estoy-mi-mejor-momento-me-refugio-mi-marido-fe_7079270_0.html"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Así serán las Campanadas para recibir el 2027: los presentadores que darán las uvas en cada cadena",
+        "cadena": "Varias",
+        "detalle": "Las cadenas tienen definidos sus presentadores y sus localizaciones, desde la Puerta del Sol hasta Elche y Santiago.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/asi-seran-las-campanadas-para-recibir-2027-estos-son-los-presentadores-que-daran-las-uvas-cada-cadena_7069915_0.html"
+      },
+      {
+        "titular": "El selecto círculo de Cristina Pedroche que ya conoce su vestido de las Campanadas",
+        "cadena": "Antena 3",
+        "detalle": "Pedroche ha revelado en 'Zapeando' quiénes conocen su vestido para las Campanadas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/selecto-circulo-cristina-pedroche-que-ya-conoce-su-vestido-las-campanadas-solo-miki-mi-padre-josie_7079233_0.html"
+      },
+      {
+        "titular": "'Feliz Año Neox' despide 2026 con sus precampanadas y un especial de 'El Club de Flo'",
+        "cadena": "Neox",
+        "detalle": "Especial con Eduardo Navarrete y Pilar Vidal el 30 de diciembre, con monólogos y conexión desde la Puerta del Sol.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/feliz-ano-neox-despide-2026-con-sus-precampanadas-junto-eduardo-navarrete-pilar-vidal-un-especial-club-flo_7079027_0.html"
+      },
+      {
+        "titular": "Las precampanadas de RTVE con Inés Hernand y Juan Carlos Rivero",
+        "cadena": "La 1",
+        "detalle": "Celebración anticipada con bromas sobre sus sustitutos y repaso a la actualidad.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/broma-ines-hernand-juan-carlos-rivero-las-precampanadas-rtve-eres-jesus-vazquez-pero-mas-hetero-vintage_7079472_0.html"
+      },
+      {
+        "titular": "RoRo debuta como humorista en el especial precampanadas de Neox",
+        "cadena": "Neox",
+        "detalle": "La creadora de contenido participa con un monólogo en el especial de Nochevieja.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/roro-debuta-como-humorista-especial-precampanadas-neox-hoy-pablo-le-apetecia-un-monologo_7079443_0.html"
+      },
+      {
+        "titular": "Iker Jiménez interrumpe sus vacaciones en Miami y entra en 'Horizonte' desde el exilio cubano",
+        "cadena": "Cuatro",
+        "detalle": "Entrada en directo desde Miami, junto a Carmen Porter, en el programa de Cuatro.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/iker-jimenez-interrumpe-sus-vacaciones-miami-entra-horizonte-desde-exilio-cubano-imagen-que-tiene-espana-es_7078976_0.html"
+      }
+    ],
+    "entrevistas": [],
+    "parrilla": [
+      {
+        "titular": "Telecinco cancela 'Vamos a ver', el programa de Patricia Pardo",
+        "cadena": "Telecinco",
+        "detalle": "Dejará de emitirse al terminar las Navidades y lo sustituye 'Forum: la vida a juicio'.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/telecinco-cancela-vamos-ver-programa-patricia-pardo-no-estoy-mi-mejor-momento-me-refugio-mi-marido-fe_7079270_0.html"
+      },
+      {
+        "titular": "Marta Riesco toma las riendas de 'El sótano' ante la ausencia de María Patiño",
+        "cadena": "Telecinco",
+        "detalle": "Cambio de presentación en el programa durante la ausencia de Patiño, con foco en cómo despedirán 2026.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/marta-riesco-toma-las-riendas-sotano-ante-ausencia-maria-patino-han-pasado-muchisimas-cosas_7079197_0.html"
+      },
+      {
+        "titular": "Las lágrimas inundan 'Pasapalabra' tras la eliminación de Sergio Lapuente después de 20 programas",
+        "cadena": "Antena 3",
+        "detalle": "Cambio relevante en la dinámica del concurso tras la salida de un concursante que llevaba 20 programas.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/las-lagrimas-inundan-pasapalabra-tras-eliminacion-sergio-lapuente-despues-20-programas_7079065_0.html"
+      }
+    ],
+    "records": [
+      {
+        "titular": "Audiencias de 2026: La 1 recupera el liderazgo tras 15 años gracias al Mundial, con Antena 3 muy cerca y Telecinco en mínimo histórico",
+        "cadena": "Varias",
+        "detalle": "La 1 supera a Antena 3 por solo tres décimas y rompe cuatro años de liderazgo de Antena 3; Atresmedia sigue como grupo líder y Telecinco marca mínimo histórico.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/audiencias-2026-1-recupera-liderazgo-15-anos-despues-con-antena-3-muy-cerca-telecinco-minimo-historico_7079116_0.html"
+      },
+      {
+        "titular": "'La cena de los idiotas' en La 1 cae y se ve superado por 'En tierra lejana' en Antena 3",
+        "cadena": "La 1",
+        "detalle": "Caída del programa de La 1 en la noche del 29 de diciembre, superado por la película de Antena 3.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-martes-29-diciembre-cena-idiotas-139089/"
+      },
+      {
+        "titular": "'El hormiguero' supera el millón y 'Hitster' lidera frente a 'Vacaciones de verano'",
+        "cadena": "Antena 3",
+        "detalle": "Datos de audiencia del miércoles 30 de diciembre, con 'El hormiguero' por encima del millón de espectadores.",
+        "fuente": "Fórmula TV",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-30-diciembre-el-hormiguero-139094/"
+      },
+      {
+        "titular": "Audiencias 30 de diciembre 2026: Antena 3 Noticias 1 lo más visto",
+        "cadena": "Antena 3",
+        "detalle": "2.083.000 espectadores y 24,5% de cuota; las temáticas de pago son la opción más vista del día con un 13%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-30-de-diciembre-2026/"
+      }
+    ]
+  }
+}
