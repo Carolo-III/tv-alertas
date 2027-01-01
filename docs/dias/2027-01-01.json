@@ -1,0 +1,100 @@
+{
+  "fecha": "2027-01-01",
+  "hay_alertas": true,
+  "resumen_ejecutivo": "Nochevieja 2026-27 marcada por las Campanadas (Silvia Abril, Manuel Carrasco y Jesús Vázquez en La 1; Pedroche y Chicote en Antena 3, con el giro del teléfono sin respuesta), el estreno de 'Me resbala' con Yolanda Ramos en La 1 y el primer '¡De viernes!' de 2027 en Telecinco.",
+  "alertas": {
+    "estrenos": [
+      {
+        "titular": "'Me resbala' ya tiene fecha para su estreno en La 1 con Yolanda Ramos al frente",
+        "cadena": "La 1",
+        "detalle": "El concurso de humor regresa con nueva presentadora, Yolanda Ramos, y un reparto de cómicos conocidos.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/me-resbala-ya-tiene-fecha-para-su-estreno-1-con-yolanda-ramos-frente_7079489_0.html"
+      },
+      {
+        "titular": "Así será el primer ¡De viernes! de 2027: Shaila Dúrcal revivirá sus Navidades de niña, Makoke y la dura historia de Claudia y su madre",
+        "cadena": "Telecinco",
+        "detalle": "Primer programa de 2027 del magacín de los viernes, con reunión de las chicas 'Hermida' en plató.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/asi-sera-primer-viernes-2027-shaila-durcal-revivira-sus-navidades-nina-makoke-dura-historia-claudia-su-madre_7079538_0.html"
+      }
+    ],
+    "deportes": [],
+    "especiales": [
+      {
+        "titular": "Silvia Abril da las campanadas en TVE junto a Manuel Carrasco y Jesús Vázquez, con una sobrefalda de 50 metros de plumas",
+        "cadena": "La 1",
+        "detalle": "Campanadas de La 1 con Silvia Abril, Jesús Vázquez y Manuel Carrasco; vestido diseñado por Pedro Aguayo para Pedro del Hierro.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/silvia-abril-mas-sofisticada-elegante-las-campanadas-junto-manuel-carrasco-jesus-vazquez-con-una-sobrefalda-plumas_7079593_0.html"
+      },
+      {
+        "titular": "El drama de la Nochevieja: nadie cogía el teléfono a Pedroche y Chicote",
+        "cadena": "Antena 3",
+        "detalle": "Giro dramático en las Campanadas de Antena 3: la espera para dar los 100.000 euros sin que nadie respondiera a la llamada de Pedroche y Chicote, con gran repercusión en redes.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/drama-nochevieja-nadie-cogia-telefono-pedroche-chicote_7079582_3.html"
+      },
+      {
+        "titular": "Pedroche y su 'vestido-lámpara led', la espera eterna para dar los 100.000 euros... Los mejores memes de la Nochevieja 2026-27",
+        "cadena": "Antena 3",
+        "detalle": "Las Campanadas de Antena 3 con Pedroche y Chicote sembraron las redes de memes por el vestido y la espera del premio.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/pedroche-su-vestido-lampara-led-espera-eterna-para-dar-los-100-000-euros-los-mejores-memes-nochevieja-2026-27_7079596_0.html"
+      },
+      {
+        "titular": "La 1 emite su resumen del año más original: una película hecha por Amenábar, Bardem y Bayona, a las órdenes de Carlos del Amor",
+        "cadena": "La 1",
+        "detalle": "Resumen del año en formato cinematográfico desde la Tabacalera de Madrid, con Clara Montes, superviviente del accidente de tren de Urda, actuando por primera vez desde entonces.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/1-emite-su-resumen-ano-mas-original-una-pelicula-hecha-por-amenabar-bardem-bayona-las-ordenes-carlos-amor_7079554_0.html"
+      },
+      {
+        "titular": "Así serán las Campanadas para recibir el 2027: estos son los presentadores que darán las uvas en cada cadena",
+        "cadena": "Varias",
+        "detalle": "Repaso de los presentadores de las Campanadas en cada cadena, desde la Puerta del Sol hasta Elche y Santiago.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/asi-seran-las-campanadas-para-recibir-2027-estos-son-los-presentadores-que-daran-las-uvas-cada-cadena_7069915_0.html"
+      },
+      {
+        "titular": "La broma de Inés Hernand a Juan Carlos Rivero en las precampanadas de RTVE",
+        "cadena": "La 1",
+        "detalle": "Especial precampanadas de RTVE con bromas sobre sus sustitutos y la actualidad.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/broma-ines-hernand-juan-carlos-rivero-las-precampanadas-rtve-eres-jesus-vazquez-pero-mas-hetero-vintage_7079472_0.html"
+      },
+      {
+        "titular": "RoRo debuta como humorista en el especial precampanadas de Neox",
+        "cadena": "Neox",
+        "detalle": "Especial precampanadas en Neox (Atresmedia) con RoRo debutando como humorista.",
+        "fuente": "20minutos TV",
+        "url": "https://www.20minutos.es/television/roro-debuta-como-humorista-especial-precampanadas-neox-hoy-pablo-le-apetecia-un-monologo_7079443_0.html"
+      }
+    ],
+    "entrevistas": [],
+    "parrilla": [],
+    "records": [
+      {
+        "titular": "'El hormiguero' supera el millón y 'Hitster' lidera frente a 'Vacaciones de verano'",
+        "cadena": "Antena 3",
+        "detalle": "Audiencias del miércoles 30 de diciembre: 'El hormiguero' supera el millón de espectadores y 'Hitster' lidera su franja.",
+        "fuente": "Fórmula TV — Portada",
+        "url": "https://www.formulatv.com/noticias/audiencias-miercoles-30-diciembre-el-hormiguero-139094/"
+      },
+      {
+        "titular": "'La cena de los idiotas' en La 1 cae y se ve superado por 'En tierra lejana' en Antena 3",
+        "cadena": "La 1",
+        "detalle": "El martes 29 de diciembre la película de La 1 cae y Antena 3 la supera con 'En tierra lejana'.",
+        "fuente": "Fórmula TV — Portada",
+        "url": "https://www.formulatv.com/noticias/audiencias-martes-29-diciembre-cena-idiotas-139089/"
+      },
+      {
+        "titular": "Audiencias 30 de diciembre 2026",
+        "cadena": "Antena 3",
+        "detalle": "'Antena 3 Noticias 1' fue lo más visto del día con 2.083.000 espectadores y un 24,5% de cuota; las temáticas de pago fueron el conjunto más visto con un 13%.",
+        "fuente": "Barlovento Comunicación",
+        "url": "https://barloventocomunicacion.es/audiencias-diarias/audiencias-30-de-diciembre-2026/"
+      }
+    ]
+  }
+}
